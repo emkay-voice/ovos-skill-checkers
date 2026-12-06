@@ -1,0 +1,163 @@
+{
+ "lang": "gl",
+ "title": "Damas",
+ "names": [
+  "damas",
+  "xogo de damas",
+  "as damas",
+  "unha partida de damas"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para nenos"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "variants": {
+  "english": [
+   "inglés",
+   "regras inglesas",
+   "americano"
+  ],
+  "continental": [
+   "danés",
+   "regras danesas",
+   "continental",
+   "internacional"
+  ]
+ },
+ "help": [
+  "axuda",
+  "como se xoga",
+  "que teño que facer"
+ ],
+ "status_q": [
+  "cantas fichas",
+  "marcador",
+  "como vou",
+  "estado"
+ ],
+ "repeat": [
+  "repite",
+  "dio outra vez",
+  "que fixeches",
+  "cal foi a túa xogada",
+  "a túa xogada"
+ ],
+ "hint": [
+  "cales poden mover",
+  "que podo mover",
+  "que fichas poden mover",
+  "unha pista"
+ ],
+ "quit": [
+  "deixa de xogar",
+  "sae do xogo",
+  "quero parar",
+  "pausa o xogo",
+  "para o xogo"
+ ],
+ "restart": [
+  "comeza de novo",
+  "desde o principio",
+  "xogo novo"
+ ],
+ "rules_q": [
+  "amosa as regras",
+  "cales son as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Ti xogas coas brancas e comezas; Emkay xoga coas negras. As casas escuras están numeradas do 1 ao 32 - di unha xogada como de e a: 22 a 18.",
+  "Unha ficha avanza unha casa en diagonal. Comer é obrigatorio: salta por riba dunha peza do outro á casa baleira de detrás, e segue mentres poidas.",
+  "Regras danesas: as fichas tamén comen cara atrás, e unha dama vai tan lonxe como queira pola diagonal e come a distancia.",
+  "Regras inglesas: as fichas só comen cara adiante, e unha dama move e come dunha casa en unha, en todas as direccións.",
+  "Unha ficha que chega á última fila corónase dama. Quen non pode mover, perde. Trinta xogadas sen comer nin mover fichas é táboas.",
+  "Nun taboleiro de verdade: move as pezas de Emkay como diga."
+ ],
+ "say": {
+  "intro": "Benvido ás damas!",
+  "welcome_back": "Benvido de novo ás damas.",
+  "bye": "A partida está gardada. Di xoga ás damas para continuar.",
+  "list": "{items} e {last}",
+  "none": "ningunha",
+  "rules_continental": "Ti xogas coas brancas e comezas; eu coas negras. As casas escuras están numeradas do 1 ao 32, así que di unha xogada como de e a: 22 a 18. Xogamos con regras danesas: as fichas tamén comen cara atrás, e as damas van lonxe. Xogas nun taboleiro de verdade? Entón move as miñas pezas como eu diga.",
+  "rules_english": "Ti xogas coas brancas e comezas; eu coas negras. As casas escuras están numeradas do 1 ao 32, así que di unha xogada como de e a: 22 a 18. Xogamos con regras inglesas: as fichas só comen cara adiante, e as damas moven unha casa. Xogas nun taboleiro de verdade? Entón move as miñas pezas como eu diga.",
+  "your_turn": "A túa xogada.",
+  "your_turn_capture": "A túa xogada - e tes que comer.",
+  "you_move": "Moves {via}.",
+  "i_move": "Movo {via}.",
+  "you_take": "Comes en {squares}.",
+  "i_take": "Como en {squares}.",
+  "you_crowned": "A túa ficha corónase dama!",
+  "i_crowned": "A miña ficha corónase dama.",
+  "status": "Ti tes {you} pezas, eu teño {me}.",
+  "you_cannot_move": "Non podes mover - gaño eu. Boa partida! Di xogo novo para outra.",
+  "i_cannot_move": "Non podo mover - gañas ti! Ben xogado!",
+  "draw": "Trinta xogadas sen comer - son táboas.",
+  "say_move": "Di unha xogada como de e a, por exemplo 22 a 18.",
+  "not_yours": "Non tes ningunha peza en {sq}.",
+  "illegal": "{frm} a {to} non é unha xogada.",
+  "must_capture": "Tes que comer - coa peza de {squares}.",
+  "which_way": "De {frm} a {to} hai máis dun camiño: {ways}. Di tamén as casas do medio.",
+  "where_to": "A peza de {frm} pode ir a {squares}. Onde?",
+  "cannot_go": "A peza de {frm} non pode mover.",
+  "can_move": "Podes mover as pezas de {squares}.",
+  "help": "Di unha xogada como de e a, por exemplo 22 a 18; nunha comida longa di tamén as casas do medio. Pregunta que pezas poden mover, cantas pezas temos, ou cal foi a miña xogada."
+ },
+ "panel": {
+  "you": "Ti",
+  "emkay": "Emkay",
+  "your_turn": "A túa xogada",
+  "must_capture": "Tes que comer!",
+  "won": "Gañaches!",
+  "lost": "Emkay gañou",
+  "draw": "Táboas"
+ },
+ "store": {
+  "name": "Damas",
+  "description": "Damas contra Emkay coa voz. As casas escuras están numeradas do 1 ao 32, así que unha xogada é só \"22 a 18\". Regras danesas ou inglesas. Xoga na pantalla ou no teu taboleiro - move as pezas de Emkay como diga. Di \"xoga ás damas\".",
+  "examples": [
+   "xoga ás damas",
+   "22 a 18",
+   "de 23 a 14 a 7",
+   "que fichas poden mover",
+   "cal foi a túa xogada",
+   "cantas fichas",
+   "xoga ás damas con regras inglesas",
+   "amosa as regras"
+  ]
+ },
+ "cp": {
+  "title": "Damas",
+  "game": "A partida",
+  "none": "Non hai partida gardada – di xoga para comezar unha.",
+  "playing": "A partida está en curso.",
+  "play": "Xogar no dispositivo",
+  "started": "Comeza no dispositivo.",
+  "reset": "Comezar de novo",
+  "was_reset": "A partida gardada borrouse.",
+  "confirm_reset": "Borrar a partida gardada?",
+  "stop": "Parar a partida",
+  "settings": "Axustes",
+  "pictures": "Amosar imaxes",
+  "layout": "Orientación da pantalla",
+  "layout_auto": "Segundo a pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "pieces": "Pezas (ti – Emkay)",
+  "rules_kind": "Regras"
+ },
+ "cp_rules": {
+  "label": "Regras",
+  "continental": "Regras danesas (continentais)",
+  "english": "Regras inglesas"
+ }
+}

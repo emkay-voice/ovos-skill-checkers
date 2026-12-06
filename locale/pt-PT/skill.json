@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-checkers.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-checkers",
+  "package_name": "ovos-skill-checkers",
+  "pip_spec": "ovos-skill-checkers",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Damas",
+  "description": "Damas contra a Emkay com a voz. As casas escuras estão numeradas de 1 a 32, por isso uma jogada é só \"22 para 18\". Regras dinamarquesas ou inglesas. Joga no ecrã ou no teu próprio tabuleiro - mexe as peças da Emkay como ela disser. Diz \"jogar damas\".",
+  "examples": [
+    "jogar damas",
+    "22 para 18",
+    "de 23 para 14 para 7",
+    "que peças podem mexer",
+    "qual foi a tua jogada",
+    "quantas peças",
+    "jogar damas com regras inglesas",
+    "mostra as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/icon.png"
+}

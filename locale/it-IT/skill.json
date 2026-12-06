@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-checkers.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-checkers",
+  "package_name": "ovos-skill-checkers",
+  "pip_spec": "ovos-skill-checkers",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Dama",
+  "description": "Dama contro Emkay con la voce. Le case scure sono numerate da 1 a 32, quindi una mossa è solo \"22 a 18\". Regole danesi o inglesi. Gioca sullo schermo o sulla tua damiera - muovi i pezzi di Emkay come dice. Di' \"gioca a dama\".",
+  "examples": [
+    "gioca a dama",
+    "22 a 18",
+    "da 23 a 14 a 7",
+    "quali pedine possono muovere",
+    "qual era la tua mossa",
+    "quante pedine",
+    "gioca a dama con le regole inglesi",
+    "mostra le regole"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/icon.png"
+}

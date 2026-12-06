@@ -1,0 +1,116 @@
+{
+ "controlpanel": 1,
+ "id": "checkers",
+ "title": "checkers.title",
+ "group": "everyday",
+ "order": 76,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.checkers.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "checkers.intro"
+  },
+  {
+   "type": "text",
+   "text": "checkers.rules"
+  },
+  {
+   "type": "status",
+   "heading": "checkers.game",
+   "query": "ovos.checkers.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "checkers.none",
+     "when": "!saved"
+    },
+    {
+     "text": "checkers.playing",
+     "when": "playing"
+    },
+    {
+     "label": "checkers.pieces",
+     "value": "{pieces}",
+     "when": "saved"
+    },
+    {
+     "label": "checkers.rules_kind",
+     "value": "{rules_kind}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "checkers.play",
+     "send": "ovos.checkers.start",
+     "done": "checkers.started",
+     "when": "!playing"
+    },
+    {
+     "label": "checkers.reset",
+     "send": "ovos.checkers.reset",
+     "done": "checkers.was_reset",
+     "when": "saved",
+     "confirm": "checkers.confirm_reset"
+    },
+    {
+     "label": "checkers.stop",
+     "send": "ovos.checkers.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "checkers.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "checkers.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "layout",
+     "label": "checkers.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "checkers.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "checkers.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "checkers.layout_landscape"
+      }
+     ]
+    },
+    {
+     "name": "rules",
+     "label": "checkers.rules_label",
+     "type": "select",
+     "default": "continental",
+     "options": [
+      {
+       "value": "continental",
+       "label": "checkers.rules_continental"
+      },
+      {
+       "value": "english",
+       "label": "checkers.rules_english"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

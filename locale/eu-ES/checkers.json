@@ -1,0 +1,162 @@
+{
+ "lang": "eu",
+ "title": "Damak",
+ "names": [
+  "damak",
+  "dama jokoa",
+  "damen jokoa",
+  "partida bat damak"
+ ],
+ "levels": {
+  "easy": [
+   "erraza",
+   "erraz",
+   "umeentzat"
+  ],
+  "hard": [
+   "zaila",
+   "zail"
+  ]
+ },
+ "variants": {
+  "english": [
+   "ingelesa",
+   "arau ingelesak",
+   "amerikarra"
+  ],
+  "continental": [
+   "daniarra",
+   "arau daniarrak",
+   "kontinentala",
+   "nazioartekoa"
+  ]
+ },
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer egin behar dut"
+ ],
+ "status_q": [
+  "zenbat fitxa",
+  "markagailua",
+  "nola noa",
+  "egoera"
+ ],
+ "repeat": [
+  "errepikatu",
+  "esan berriro",
+  "zer egin duzu",
+  "zein izan da zure mugimendua",
+  "zure mugimendua"
+ ],
+ "hint": [
+  "zeintzuk mugi daitezke",
+  "zer mugi dezaket",
+  "zein fitxa mugi daitezke",
+  "aholku bat"
+ ],
+ "quit": [
+  "utzi jokatzeari",
+  "irten jokotik",
+  "gelditu nahi dut",
+  "pausatu jokoa",
+  "gelditu jokoa"
+ ],
+ "restart": [
+  "hasi berriro",
+  "hasieratik",
+  "joko berria"
+ ],
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_heading": "Arauak",
+ "rules_page": [
+  "Zuk zuriekin jokatzen duzu eta zu hasten zara; Emkayk beltzekin. Lauki ilunak 1etik 32ra zenbakituta daude - esan mugimendu bat nondik eta nora: 22tik 18ra.",
+  "Fitxa batek lauki bat aurrera egiten du diagonalean. Jatea derrigorrezkoa da: salto egin bestearen pieza baten gainetik atzeko lauki hutsera, eta jarraitu ahal duzun bitartean.",
+  "Arau daniarrak: fitxek atzerantz ere jaten dute, eta dama batek diagonalean nahi bezain urrun egiten du eta urrunetik jaten du.",
+  "Arau ingelesak: fitxek aurrerantz bakarrik jaten dute, eta dama batek lauki bat mugitzen du eta jaten du aldiko, norabide guztietan.",
+  "Azken errenkadara iristen den fitxa dama bihurtzen da. Mugitu ezin duenak galtzen du. Hogeita hamar mugimendu jan gabe edo fitxarik mugitu gabe berdinketa da.",
+  "Benetako taula batean: mugitu Emkayren piezak berak esan bezala."
+ ],
+ "say": {
+  "intro": "Ongi etorri Dametara!",
+  "welcome_back": "Ongi etorri berriro Dametara.",
+  "bye": "Jokoa gordeta dago. Esan jokatu damak jarraitzeko.",
+  "list": "{items} eta {last}",
+  "none": "bat ere ez",
+  "rules_continental": "Zuk zuriekin jokatzen duzu eta zu hasten zara; nik beltzekin. Lauki ilunak 1etik 32ra zenbakituta daude, beraz esan mugimendua nondik eta nora: 22tik 18ra. Arau daniarrekin jokatzen dugu: fitxek atzerantz ere jaten dute, eta damek urrun egiten dute. Benetako taula batean ari zara? Orduan mugitu nire piezak nik esan bezala.",
+  "rules_english": "Zuk zuriekin jokatzen duzu eta zu hasten zara; nik beltzekin. Lauki ilunak 1etik 32ra zenbakituta daude, beraz esan mugimendua nondik eta nora: 22tik 18ra. Arau ingelesekin jokatzen dugu: fitxek aurrerantz bakarrik jaten dute, eta damek lauki bat egiten dute. Benetako taula batean ari zara? Orduan mugitu nire piezak nik esan bezala.",
+  "your_turn": "Zure txanda.",
+  "your_turn_capture": "Zure txanda - eta jan behar duzu.",
+  "you_move": "Mugitzen duzu: {via}.",
+  "i_move": "Mugitzen dut: {via}.",
+  "you_take": "Hemen jaten duzu: {squares}.",
+  "i_take": "Hemen jaten dut: {squares}.",
+  "you_crowned": "Zure fitxa dama bihurtzen da!",
+  "i_crowned": "Nire fitxa dama bihurtzen da.",
+  "status": "Zuk {you} pieza dituzu, nik {me}.",
+  "you_cannot_move": "Ezin duzu mugitu - nik irabazten dut. Joko ona! Esan joko berria beste baterako.",
+  "i_cannot_move": "Ezin dut mugitu - zuk irabazten duzu! Ondo jokatua!",
+  "draw": "Hogeita hamar mugimendu jan gabe - berdinketa.",
+  "say_move": "Esan mugimendu bat nondik eta nora, adibidez 22tik 18ra.",
+  "not_yours": "Ez dago zure piezarik {sq}ean.",
+  "illegal": "{frm}tik {to}ra ez da mugimendua.",
+  "must_capture": "Jan behar duzu - pieza honekin: {squares}.",
+  "which_way": "{frm}tik {to}ra bide bat baino gehiago dago: {ways}. Esan tarteko laukiak ere.",
+  "where_to": "{frm}eko piezak hona joan daiteke: {squares}. Nora?",
+  "cannot_go": "{frm}eko pieza ezin da mugitu.",
+  "can_move": "Pieza hauek mugi ditzakezu: {squares}.",
+  "help": "Esan mugimendu bat nondik eta nora, adibidez 22tik 18ra; jate luze batean esan tarteko laukiak ere. Galdetu zein pieza mugi daitezkeen, zenbat pieza ditugun, edo zein izan den nire mugimendua."
+ },
+ "panel": {
+  "you": "Zu",
+  "emkay": "Emkay",
+  "your_turn": "Zure txanda",
+  "must_capture": "Jan behar duzu!",
+  "won": "Irabazi duzu!",
+  "lost": "Emkayk irabazi du",
+  "draw": "Berdinketa"
+ },
+ "store": {
+  "name": "Damak",
+  "description": "Damak Emkayren aurka ahotsez. Lauki ilunak 1etik 32ra zenbakituta daude, beraz mugimendu bat \"22tik 18ra\" besterik ez da. Arau daniarrak edo ingelesak. Jokatu pantailan edo zure taulan - mugitu Emkayren piezak berak esan bezala. Esan \"jokatu damak\".",
+  "examples": [
+   "jokatu damak",
+   "22tik 18ra",
+   "23tik 14ra 7ra",
+   "zein fitxa mugi daitezke",
+   "zein izan da zure mugimendua",
+   "zenbat fitxa",
+   "jokatu damak arau ingelesekin",
+   "erakutsi arauak"
+  ]
+ },
+ "cp": {
+  "title": "Damak",
+  "game": "Jokoa",
+  "none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+  "playing": "Jokoa martxan dago.",
+  "play": "Jokatu gailuan",
+  "started": "Gailuan hasten da.",
+  "reset": "Hasi berriro",
+  "was_reset": "Gordetako jokoa ezabatu da.",
+  "confirm_reset": "Gordetako jokoa ezabatu?",
+  "stop": "Gelditu jokoa",
+  "settings": "Ezarpenak",
+  "pictures": "Erakutsi irudiak",
+  "layout": "Pantailaren norabidea",
+  "layout_auto": "Pantaila dagoen bezala",
+  "layout_portrait": "Bertikala",
+  "layout_landscape": "Horizontala",
+  "pieces": "Piezak (zu – Emkay)",
+  "rules_kind": "Arauak"
+ },
+ "cp_rules": {
+  "label": "Arauak",
+  "continental": "Arau daniarrak (kontinentalak)",
+  "english": "Arau ingelesak"
+ }
+}

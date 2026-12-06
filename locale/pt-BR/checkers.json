@@ -1,0 +1,163 @@
+{
+ "lang": "pt",
+ "title": "Damas",
+ "names": [
+  "damas",
+  "jogo de damas",
+  "as damas",
+  "uma partida de damas"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para crianças"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "variants": {
+  "english": [
+   "inglês",
+   "regras inglesas",
+   "americano"
+  ],
+  "continental": [
+   "dinamarquês",
+   "regras dinamarquesas",
+   "continental",
+   "internacional"
+  ]
+ },
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que eu faço"
+ ],
+ "status_q": [
+  "quantas peças",
+  "placar",
+  "como estou",
+  "situação"
+ ],
+ "repeat": [
+  "repita",
+  "diga de novo",
+  "o que você fez",
+  "qual foi sua jogada",
+  "sua jogada"
+ ],
+ "hint": [
+  "quais podem mover",
+  "o que eu posso mover",
+  "quais peças podem mover",
+  "uma dica"
+ ],
+ "quit": [
+  "parar de jogar",
+  "sair do jogo",
+  "quero parar",
+  "pausar o jogo",
+  "pare o jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do começo",
+  "novo jogo"
+ ],
+ "rules_q": [
+  "mostre as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Você joga com as brancas e começa; a Emkay joga com as pretas. As casas escuras são numeradas de 1 a 32 - diga uma jogada como de e para: 22 para 18.",
+  "Uma pedra anda uma casa na diagonal para a frente. Capturar é obrigatório: pule sobre uma peça do outro para a casa vazia atrás, e continue enquanto puder.",
+  "Regras dinamarquesas: as pedras também capturam para trás, e uma dama anda o quanto quiser na diagonal e captura de longe.",
+  "Regras inglesas: as pedras só capturam para a frente, e uma dama anda e captura uma casa por vez, em todas as direções.",
+  "Uma pedra que chega à última fileira vira dama. Quem não pode mover perde. Trinta jogadas sem captura nem movimento de pedra é empate.",
+  "Num tabuleiro de verdade: mova as peças da Emkay como ela disser."
+ ],
+ "say": {
+  "intro": "Bem-vindo às Damas!",
+  "welcome_back": "Bem-vindo de volta às Damas.",
+  "bye": "O jogo está salvo. Diga jogar damas para continuar.",
+  "list": "{items} e {last}",
+  "none": "nenhuma",
+  "rules_continental": "Você joga com as brancas e começa; eu com as pretas. As casas escuras são numeradas de 1 a 32, então diga uma jogada como de e para: 22 para 18. Jogamos com regras dinamarquesas: as pedras também capturam para trás, e as damas vão longe. Está jogando num tabuleiro de verdade? Então mova minhas peças como eu disser.",
+  "rules_english": "Você joga com as brancas e começa; eu com as pretas. As casas escuras são numeradas de 1 a 32, então diga uma jogada como de e para: 22 para 18. Jogamos com regras inglesas: as pedras só capturam para a frente, e as damas andam uma casa. Está jogando num tabuleiro de verdade? Então mova minhas peças como eu disser.",
+  "your_turn": "Sua jogada.",
+  "your_turn_capture": "Sua jogada - e você tem que capturar.",
+  "you_move": "Você joga {via}.",
+  "i_move": "Eu jogo {via}.",
+  "you_take": "Você captura em {squares}.",
+  "i_take": "Eu capturo em {squares}.",
+  "you_crowned": "Sua pedra vira dama!",
+  "i_crowned": "Minha pedra vira dama.",
+  "status": "Você tem {you} peças, eu tenho {me}.",
+  "you_cannot_move": "Você não pode mover - eu ganho. Bom jogo! Diga novo jogo para outro.",
+  "i_cannot_move": "Eu não posso mover - você ganha! Muito bem jogado!",
+  "draw": "Trinta jogadas sem captura - é empate.",
+  "say_move": "Diga uma jogada como de e para, por exemplo 22 para 18.",
+  "not_yours": "Não há peça sua em {sq}.",
+  "illegal": "{frm} para {to} não é uma jogada.",
+  "must_capture": "Você tem que capturar - com a peça em {squares}.",
+  "which_way": "De {frm} para {to} há mais de um caminho: {ways}. Diga também as casas no meio.",
+  "where_to": "A peça em {frm} pode ir para {squares}. Para onde?",
+  "cannot_go": "A peça em {frm} não pode mover.",
+  "can_move": "Você pode mover as peças em {squares}.",
+  "help": "Diga uma jogada como de e para, por exemplo 22 para 18; numa captura longa diga também as casas no meio. Pergunte quais peças podem mover, quantas peças temos, ou qual foi minha jogada."
+ },
+ "panel": {
+  "you": "Você",
+  "emkay": "Emkay",
+  "your_turn": "Sua jogada",
+  "must_capture": "Você tem que capturar!",
+  "won": "Você ganhou!",
+  "lost": "Emkay ganhou",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Damas",
+  "description": "Damas contra a Emkay com a voz. As casas escuras são numeradas de 1 a 32, então uma jogada é só \"22 para 18\". Regras dinamarquesas ou inglesas. Jogue na tela ou no seu próprio tabuleiro - mova as peças da Emkay como ela disser. Diga \"jogar damas\".",
+  "examples": [
+   "jogar damas",
+   "22 para 18",
+   "de 23 para 14 para 7",
+   "quais peças podem mover",
+   "qual foi sua jogada",
+   "quantas peças",
+   "jogar damas com regras inglesas",
+   "mostre as regras"
+  ]
+ },
+ "cp": {
+  "title": "Damas",
+  "game": "O jogo",
+  "none": "Nenhum jogo salvo – diga jogar para começar um.",
+  "playing": "O jogo está em andamento.",
+  "play": "Jogar no aparelho",
+  "started": "Começa no aparelho.",
+  "reset": "Começar de novo",
+  "was_reset": "O jogo salvo foi apagado.",
+  "confirm_reset": "Apagar o jogo salvo?",
+  "stop": "Parar o jogo",
+  "settings": "Configurações",
+  "pictures": "Mostrar imagens",
+  "layout": "Orientação da tela",
+  "layout_auto": "Como a tela está",
+  "layout_portrait": "Retrato",
+  "layout_landscape": "Paisagem",
+  "pieces": "Peças (você – Emkay)",
+  "rules_kind": "Regras"
+ },
+ "cp_rules": {
+  "label": "Regras",
+  "continental": "Regras dinamarquesas (continentais)",
+  "english": "Regras inglesas"
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-checkers.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-checkers",
+  "package_name": "ovos-skill-checkers",
+  "pip_spec": "ovos-skill-checkers",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Damak",
+  "description": "Damak Emkayren aurka ahotsez. Lauki ilunak 1etik 32ra zenbakituta daude, beraz mugimendu bat \"22tik 18ra\" besterik ez da. Arau daniarrak edo ingelesak. Jokatu pantailan edo zure taulan - mugitu Emkayren piezak berak esan bezala. Esan \"jokatu damak\".",
+  "examples": [
+    "jokatu damak",
+    "22tik 18ra",
+    "23tik 14ra 7ra",
+    "zein fitxa mugi daitezke",
+    "zein izan da zure mugimendua",
+    "zenbat fitxa",
+    "jokatu damak arau ingelesekin",
+    "erakutsi arauak"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/icon.png"
+}

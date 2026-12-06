@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-checkers.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-checkers",
+  "package_name": "ovos-skill-checkers",
+  "pip_spec": "ovos-skill-checkers",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Dames",
+  "description": "Le jeu de dames contre Emkay, à la voix. Les cases foncées sont numérotées de 1 à 32, alors un coup, c'est juste \"22 à 18\". Règles danoises ou anglaises. Joue à l'écran ou sur ton propre damier - déplace les pièces d'Emkay comme il le dit. Dis \"joue aux dames\".",
+  "examples": [
+    "joue aux dames",
+    "22 à 18",
+    "de 23 à 14 à 7",
+    "quelles pièces peuvent bouger",
+    "quel était ton coup",
+    "combien de pions",
+    "joue aux dames avec les règles anglaises",
+    "montre les règles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/icon.png"
+}

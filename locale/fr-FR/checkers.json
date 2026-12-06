@@ -1,0 +1,162 @@
+{
+ "lang": "fr",
+ "title": "Dames",
+ "names": [
+  "dames",
+  "jeu de dames",
+  "les dames",
+  "une partie de dames"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "pour les enfants"
+  ],
+  "hard": [
+   "difficile",
+   "dur"
+  ]
+ },
+ "variants": {
+  "english": [
+   "anglais",
+   "règles anglaises",
+   "américain"
+  ],
+  "continental": [
+   "danois",
+   "règles danoises",
+   "continental",
+   "international"
+  ]
+ },
+ "help": [
+  "aide",
+  "comment on joue",
+  "qu'est-ce que je dois faire"
+ ],
+ "status_q": [
+  "combien de pions",
+  "le score",
+  "où j'en suis",
+  "statut"
+ ],
+ "repeat": [
+  "répète",
+  "redis-le",
+  "qu'est-ce que tu as fait",
+  "quel était ton coup",
+  "ton coup"
+ ],
+ "hint": [
+  "lesquels peuvent bouger",
+  "qu'est-ce que je peux bouger",
+  "quels pions peuvent bouger",
+  "un indice"
+ ],
+ "quit": [
+  "arrête de jouer",
+  "quitte le jeu",
+  "je veux arrêter",
+  "mets le jeu en pause",
+  "arrête le jeu"
+ ],
+ "restart": [
+  "recommence",
+  "depuis le début",
+  "nouvelle partie"
+ ],
+ "rules_q": [
+  "montre les règles",
+  "quelles sont les règles",
+  "les règles",
+  "règles"
+ ],
+ "rules_heading": "Règles",
+ "rules_page": [
+  "Tu joues les blancs et tu commences ; Emkay joue les noirs. Les cases foncées sont numérotées de 1 à 32 - dis un coup comme de et à : 22 à 18.",
+  "Un pion avance d'une case en diagonale. La prise est obligatoire : saute par-dessus une pièce de l'autre vers la case vide derrière, et continue tant que tu peux.",
+  "Règles danoises : les pions prennent aussi en arrière, et une dame va aussi loin qu'elle veut sur la diagonale et prend à distance.",
+  "Règles anglaises : les pions ne prennent qu'en avant, et une dame avance et prend d'une case à la fois, dans toutes les directions.",
+  "Un pion qui atteint la dernière rangée devient dame. Celui qui ne peut plus jouer a perdu. Trente coups sans prise ni coup de pion font match nul.",
+  "Sur un vrai damier : déplace les pièces d'Emkay comme il le dit."
+ ],
+ "say": {
+  "intro": "Bienvenue au jeu de dames !",
+  "welcome_back": "Bon retour au jeu de dames.",
+  "bye": "La partie est sauvegardée. Dis joue aux dames pour continuer.",
+  "list": "{items} et {last}",
+  "none": "aucun",
+  "rules_continental": "Tu joues les blancs et tu commences ; je joue les noirs. Les cases foncées sont numérotées de 1 à 32, alors dis un coup comme de et à : 22 à 18. On joue les règles danoises : les pions prennent aussi en arrière, et les dames vont loin. Tu joues sur un vrai damier ? Alors déplace mes pièces comme je le dis.",
+  "rules_english": "Tu joues les blancs et tu commences ; je joue les noirs. Les cases foncées sont numérotées de 1 à 32, alors dis un coup comme de et à : 22 à 18. On joue les règles anglaises : les pions ne prennent qu'en avant, et les dames avancent d'une case. Tu joues sur un vrai damier ? Alors déplace mes pièces comme je le dis.",
+  "your_turn": "À toi.",
+  "your_turn_capture": "À toi - et tu dois prendre.",
+  "you_move": "Tu joues {via}.",
+  "i_move": "Je joue {via}.",
+  "you_take": "Tu prends en {squares}.",
+  "i_take": "Je prends en {squares}.",
+  "you_crowned": "Ton pion devient dame !",
+  "i_crowned": "Mon pion devient dame.",
+  "status": "Tu as {you} pièces, j'en ai {me}.",
+  "you_cannot_move": "Tu ne peux plus jouer - je gagne. Belle partie ! Dis nouvelle partie pour en refaire une.",
+  "i_cannot_move": "Je ne peux plus jouer - tu gagnes ! Bien joué !",
+  "draw": "Trente coups sans prise - match nul.",
+  "say_move": "Dis un coup comme de et à, par exemple 22 à 18.",
+  "not_yours": "Il n'y a pas de pièce à toi en {sq}.",
+  "illegal": "{frm} à {to} n'est pas un coup.",
+  "must_capture": "Tu dois prendre - avec la pièce en {squares}.",
+  "which_way": "De {frm} à {to}, il y a plusieurs chemins : {ways}. Dis aussi les cases entre les deux.",
+  "where_to": "La pièce en {frm} peut aller en {squares}. Où ?",
+  "cannot_go": "La pièce en {frm} ne peut pas bouger.",
+  "can_move": "Tu peux bouger les pièces en {squares}.",
+  "help": "Dis un coup comme de et à, par exemple 22 à 18 ; pour une longue prise, dis aussi les cases entre les deux. Demande quelles pièces peuvent bouger, combien de pièces on a, ou quel était mon coup."
+ },
+ "panel": {
+  "you": "Toi",
+  "emkay": "Emkay",
+  "your_turn": "À toi",
+  "must_capture": "Tu dois prendre !",
+  "won": "Tu as gagné !",
+  "lost": "Emkay a gagné",
+  "draw": "Match nul"
+ },
+ "store": {
+  "name": "Dames",
+  "description": "Le jeu de dames contre Emkay, à la voix. Les cases foncées sont numérotées de 1 à 32, alors un coup, c'est juste \"22 à 18\". Règles danoises ou anglaises. Joue à l'écran ou sur ton propre damier - déplace les pièces d'Emkay comme il le dit. Dis \"joue aux dames\".",
+  "examples": [
+   "joue aux dames",
+   "22 à 18",
+   "de 23 à 14 à 7",
+   "quelles pièces peuvent bouger",
+   "quel était ton coup",
+   "combien de pions",
+   "joue aux dames avec les règles anglaises",
+   "montre les règles"
+  ]
+ },
+ "cp": {
+  "title": "Dames",
+  "game": "La partie",
+  "none": "Aucune partie sauvegardée – dis joue pour en commencer une.",
+  "playing": "La partie est en cours.",
+  "play": "Jouer sur l'appareil",
+  "started": "Elle démarre sur l'appareil.",
+  "reset": "Recommencer",
+  "was_reset": "La partie sauvegardée est supprimée.",
+  "confirm_reset": "Supprimer la partie sauvegardée ?",
+  "stop": "Arrêter la partie",
+  "settings": "Réglages",
+  "pictures": "Afficher les images",
+  "layout": "Orientation de l'écran",
+  "layout_auto": "Comme l'écran est posé",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Paysage",
+  "pieces": "Pièces (toi – Emkay)",
+  "rules_kind": "Règles"
+ },
+ "cp_rules": {
+  "label": "Règles",
+  "continental": "Règles danoises (continentales)",
+  "english": "Règles anglaises"
+ }
+}

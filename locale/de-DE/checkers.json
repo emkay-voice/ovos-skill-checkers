@@ -1,0 +1,163 @@
+{
+ "lang": "de",
+ "title": "Dame",
+ "names": [
+  "dame",
+  "damespiel",
+  "das damespiel",
+  "eine partie dame"
+ ],
+ "levels": {
+  "easy": [
+   "leicht",
+   "einfach",
+   "für kinder"
+  ],
+  "hard": [
+   "schwer",
+   "schwierig"
+  ]
+ },
+ "variants": {
+  "english": [
+   "englisch",
+   "englische regeln",
+   "amerikanisch"
+  ],
+  "continental": [
+   "dänisch",
+   "dänische regeln",
+   "kontinental",
+   "international"
+  ]
+ },
+ "help": [
+  "hilfe",
+  "wie spielt man",
+  "was muss ich tun"
+ ],
+ "status_q": [
+  "wie viele steine",
+  "spielstand",
+  "wie stehe ich",
+  "status"
+ ],
+ "repeat": [
+  "wiederhole",
+  "sag das nochmal",
+  "was hast du gemacht",
+  "was war dein zug",
+  "dein zug"
+ ],
+ "hint": [
+  "welche können ziehen",
+  "was kann ich ziehen",
+  "welche steine können ziehen",
+  "ein tipp"
+ ],
+ "quit": [
+  "hör auf zu spielen",
+  "spiel beenden",
+  "ich will aufhören",
+  "spiel pausieren",
+  "stopp das spiel"
+ ],
+ "restart": [
+  "von vorne",
+  "neu anfangen",
+  "neues spiel"
+ ],
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln",
+  "regeln"
+ ],
+ "rules_heading": "Regeln",
+ "rules_page": [
+  "Du spielst Weiß und fängst an; Emkay spielt Schwarz. Die dunklen Felder sind von 1 bis 32 nummeriert - sag einen Zug als von und nach: 22 nach 18.",
+  "Ein Stein zieht ein Feld schräg vorwärts. Schlagen ist Pflicht: spring über einen Stein des anderen auf das freie Feld dahinter, und schlag weiter, solange es geht.",
+  "Dänische Regeln: Steine schlagen auch rückwärts, und eine Dame zieht beliebig weit auf der Diagonale und schlägt aus der Ferne.",
+  "Englische Regeln: Steine schlagen nur vorwärts, und eine Dame zieht und schlägt ein Feld weit, in alle Richtungen.",
+  "Ein Stein, der die hinterste Reihe erreicht, wird Dame. Wer nicht ziehen kann, verliert. Dreißig Züge ohne Schlagen oder Steinzug sind unentschieden.",
+  "Auf einem echten Brett: zieh Emkays Steine, wie es sagt."
+ ],
+ "say": {
+  "intro": "Willkommen bei Dame!",
+  "welcome_back": "Willkommen zurück bei Dame.",
+  "bye": "Das Spiel ist gespeichert. Sag spiele Dame, um weiterzumachen.",
+  "list": "{items} und {last}",
+  "none": "keine",
+  "rules_continental": "Du spielst Weiß und fängst an; ich spiele Schwarz. Die dunklen Felder sind von 1 bis 32 nummeriert, also sag einen Zug als von und nach: 22 nach 18. Wir spielen dänische Regeln: Steine schlagen auch rückwärts, und Damen ziehen weit. Spielst du auf einem echten Brett? Dann zieh meine Steine, wie ich es sage.",
+  "rules_english": "Du spielst Weiß und fängst an; ich spiele Schwarz. Die dunklen Felder sind von 1 bis 32 nummeriert, also sag einen Zug als von und nach: 22 nach 18. Wir spielen englische Regeln: Steine schlagen nur vorwärts, und Damen ziehen ein Feld. Spielst du auf einem echten Brett? Dann zieh meine Steine, wie ich es sage.",
+  "your_turn": "Dein Zug.",
+  "your_turn_capture": "Dein Zug - und du musst schlagen.",
+  "you_move": "Du ziehst {via}.",
+  "i_move": "Ich ziehe {via}.",
+  "you_take": "Du schlägst auf {squares}.",
+  "i_take": "Ich schlage auf {squares}.",
+  "you_crowned": "Dein Stein wird Dame!",
+  "i_crowned": "Mein Stein wird Dame.",
+  "status": "Du hast {you} Steine, ich habe {me}.",
+  "you_cannot_move": "Du kannst nicht ziehen - ich gewinne. Gutes Spiel! Sag neues Spiel für noch eins.",
+  "i_cannot_move": "Ich kann nicht ziehen - du gewinnst! Gut gespielt!",
+  "draw": "Dreißig Züge ohne Schlagen - unentschieden.",
+  "say_move": "Sag einen Zug als von und nach, zum Beispiel 22 nach 18.",
+  "not_yours": "Auf {sq} steht kein Stein von dir.",
+  "illegal": "{frm} nach {to} ist kein Zug.",
+  "must_capture": "Du musst schlagen - mit dem Stein auf {squares}.",
+  "which_way": "Von {frm} nach {to} gibt es mehrere Wege: {ways}. Sag auch die Felder dazwischen.",
+  "where_to": "Der Stein auf {frm} kann nach {squares}. Wohin?",
+  "cannot_go": "Der Stein auf {frm} kann nicht ziehen.",
+  "can_move": "Du kannst die Steine auf {squares} ziehen.",
+  "help": "Sag einen Zug als von und nach, zum Beispiel 22 nach 18; bei einem langen Schlag sag auch die Felder dazwischen. Frag, welche Steine ziehen können, wie viele Steine wir haben, oder was mein Zug war."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Dein Zug",
+  "must_capture": "Du musst schlagen!",
+  "won": "Du hast gewonnen!",
+  "lost": "Emkay hat gewonnen",
+  "draw": "Unentschieden"
+ },
+ "store": {
+  "name": "Dame",
+  "description": "Dame gegen Emkay per Stimme. Die dunklen Felder sind von 1 bis 32 nummeriert, also ist ein Zug einfach \"22 nach 18\". Dänische oder englische Regeln. Spiel auf dem Bildschirm oder auf deinem eigenen Brett - zieh Emkays Steine, wie es sagt. Sag \"spiele Dame\".",
+  "examples": [
+   "spiele Dame",
+   "22 nach 18",
+   "von 23 nach 14 nach 7",
+   "welche Steine können ziehen",
+   "was war dein Zug",
+   "wie viele Steine",
+   "spiele Dame mit englischen Regeln",
+   "zeig die Regeln"
+  ]
+ },
+ "cp": {
+  "title": "Dame",
+  "game": "Das Spiel",
+  "none": "Kein gespeichertes Spiel – sag spiele, um eins zu starten.",
+  "playing": "Das Spiel läuft gerade.",
+  "play": "Auf dem Gerät spielen",
+  "started": "Es startet auf dem Gerät.",
+  "reset": "Neu anfangen",
+  "was_reset": "Das gespeicherte Spiel ist weg.",
+  "confirm_reset": "Das gespeicherte Spiel wegwerfen?",
+  "stop": "Spiel beenden",
+  "settings": "Einstellungen",
+  "pictures": "Bilder zeigen",
+  "layout": "Bildschirmausrichtung",
+  "layout_auto": "Wie der Bildschirm steht",
+  "layout_portrait": "Hochformat",
+  "layout_landscape": "Querformat",
+  "pieces": "Steine (du – Emkay)",
+  "rules_kind": "Regeln"
+ },
+ "cp_rules": {
+  "label": "Regeln",
+  "continental": "Dänische (kontinentale) Regeln",
+  "english": "Englische Regeln"
+ }
+}

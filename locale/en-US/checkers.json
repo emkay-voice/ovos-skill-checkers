@@ -1,0 +1,164 @@
+{
+ "lang": "en",
+ "title": "Checkers",
+ "names": [
+  "checkers",
+  "draughts",
+  "the checkers game",
+  "a game of checkers"
+ ],
+ "levels": {
+  "easy": [
+   "easy",
+   "an easy",
+   "for kids"
+  ],
+  "hard": [
+   "hard",
+   "difficult",
+   "a hard"
+  ]
+ },
+ "variants": {
+  "english": [
+   "english",
+   "english rules",
+   "american"
+  ],
+  "continental": [
+   "continental",
+   "danish",
+   "danish rules",
+   "international"
+  ]
+ },
+ "help": [
+  "help",
+  "how do i play",
+  "what do i do"
+ ],
+ "status_q": [
+  "how many pieces",
+  "score",
+  "how am i doing",
+  "status"
+ ],
+ "repeat": [
+  "repeat",
+  "say that again",
+  "what did you do",
+  "what was your move",
+  "your move"
+ ],
+ "hint": [
+  "which can move",
+  "what can i move",
+  "which pieces can move",
+  "hint"
+ ],
+ "quit": [
+  "stop playing",
+  "quit the game",
+  "i want to stop",
+  "pause the game",
+  "stop the game"
+ ],
+ "restart": [
+  "start over",
+  "from the beginning",
+  "new game"
+ ],
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "rules_heading": "Rules",
+ "rules_page": [
+  "You play white and begin; Emkay plays black. The dark squares are numbered 1 to 32 - say a move as from and to: 22 to 18.",
+  "A man moves one square diagonally forward. Capturing is compulsory: jump over a piece of the other's onto the empty square behind it, and go on jumping as long as you can.",
+  "Continental rules (as in Denmark): men also capture backwards, and a king flies any distance along a diagonal and captures from afar.",
+  "English rules: men capture forward only, and a king moves and captures one square at a time, in any direction.",
+  "A man reaching the far row becomes a king. A player who cannot move loses. Thirty moves without a capture or a man moving is a draw.",
+  "On a real board: move Emkay's pieces as it says."
+ ],
+ "say": {
+  "intro": "Welcome to Checkers!",
+  "welcome_back": "Welcome back to Checkers.",
+  "bye": "The game is saved. Say play checkers to go on.",
+  "list": "{items} and {last}",
+  "none": "none",
+  "rules_continental": "You play white and begin; I play black. The dark squares are numbered 1 to 32, so say a move as from and to: 22 to 18. We play continental rules: men capture backwards too, and kings fly. Playing on a real board? Then move my pieces as I say.",
+  "rules_english": "You play white and begin; I play black. The dark squares are numbered 1 to 32, so say a move as from and to: 22 to 18. We play English rules: men capture forward only, and kings move one square. Playing on a real board? Then move my pieces as I say.",
+  "your_turn": "Your move.",
+  "your_turn_capture": "Your move - and you must capture.",
+  "you_move": "You move {via}.",
+  "i_move": "I move {via}.",
+  "you_take": "You take on {squares}.",
+  "i_take": "I take on {squares}.",
+  "you_crowned": "Your man is crowned king!",
+  "i_crowned": "My man is crowned king.",
+  "status": "You have {you} pieces, I have {me}.",
+  "you_cannot_move": "You cannot move - I win. Good game! Say new game for another.",
+  "i_cannot_move": "I cannot move - you win! Well played!",
+  "draw": "Thirty moves without a capture - it is a draw.",
+  "say_move": "Say a move as from and to, like 22 to 18.",
+  "not_yours": "There is no piece of yours on {sq}.",
+  "illegal": "{frm} to {to} is not a move.",
+  "must_capture": "You must capture - with the piece on {squares}.",
+  "which_way": "From {frm} to {to} goes more than one way: {ways}. Say the squares in between too.",
+  "where_to": "The piece on {frm} can go to {squares}. Where to?",
+  "cannot_go": "The piece on {frm} cannot move.",
+  "can_move": "You can move the pieces on {squares}.",
+  "help": "Say a move as from and to, like 22 to 18; for a long capture say the squares in between too. Ask which pieces can move, how many pieces we have, or what my move was."
+ },
+ "panel": {
+  "you": "You",
+  "emkay": "Emkay",
+  "your_turn": "Your move",
+  "must_capture": "You must capture!",
+  "won": "You won!",
+  "lost": "Emkay won",
+  "draw": "Draw"
+ },
+ "store": {
+  "name": "Checkers",
+  "description": "Checkers (draughts) against Emkay by voice. The dark squares are numbered 1 to 32, so a move is just \"22 to 18\". Continental rules as in Denmark, or English rules. Play on the screen, or on your own board - move Emkay's pieces as it says. Say \"play checkers\".",
+  "examples": [
+   "play checkers",
+   "22 to 18",
+   "from 23 to 14 to 7",
+   "which pieces can move",
+   "what was your move",
+   "how many pieces",
+   "play checkers with english rules",
+   "show the rules"
+  ]
+ },
+ "cp": {
+  "title": "Checkers",
+  "game": "The game",
+  "none": "No saved game – say play to start one.",
+  "playing": "The game is on now.",
+  "play": "Play on the device",
+  "started": "It starts on the device.",
+  "reset": "Start over",
+  "was_reset": "The saved game is gone.",
+  "confirm_reset": "Throw the saved game away?",
+  "stop": "Stop the game",
+  "settings": "Settings",
+  "pictures": "Show pictures",
+  "layout": "Screen layout",
+  "layout_auto": "As the screen stands",
+  "layout_portrait": "Standing (portrait)",
+  "layout_landscape": "Lying (landscape)",
+  "pieces": "Pieces (you – Emkay)",
+  "rules_kind": "Rules"
+ },
+ "cp_rules": {
+  "label": "Rules",
+  "continental": "Continental (as in Denmark)",
+  "english": "English draughts"
+ }
+}

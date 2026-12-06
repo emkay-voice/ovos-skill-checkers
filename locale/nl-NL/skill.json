@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-checkers.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-checkers",
+  "package_name": "ovos-skill-checkers",
+  "pip_spec": "ovos-skill-checkers",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Dammen",
+  "description": "Dammen tegen Emkay met je stem. De donkere velden zijn genummerd van 1 tot 32, dus een zet is gewoon \"22 naar 18\". Deense of Engelse regels. Speel op het scherm of op je eigen bord - zet de stukken van Emkay zoals hij zegt. Zeg \"speel dammen\".",
+  "examples": [
+    "speel dammen",
+    "22 naar 18",
+    "van 23 naar 14 naar 7",
+    "welke stukken kunnen zetten",
+    "wat was je zet",
+    "hoeveel stukken",
+    "speel dammen met Engelse regels",
+    "laat de regels zien"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/icon.png"
+}

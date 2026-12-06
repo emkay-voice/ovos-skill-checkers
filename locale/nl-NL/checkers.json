@@ -1,0 +1,163 @@
+{
+ "lang": "nl",
+ "title": "Dammen",
+ "names": [
+  "dammen",
+  "damspel",
+  "het damspel",
+  "een potje dammen"
+ ],
+ "levels": {
+  "easy": [
+   "makkelijk",
+   "makkelijke",
+   "voor kinderen"
+  ],
+  "hard": [
+   "moeilijk",
+   "moeilijke"
+  ]
+ },
+ "variants": {
+  "english": [
+   "engels",
+   "engelse regels",
+   "amerikaans"
+  ],
+  "continental": [
+   "deens",
+   "deense regels",
+   "continentaal",
+   "internationaal"
+  ]
+ },
+ "help": [
+  "help",
+  "hoe speel je",
+  "wat moet ik doen"
+ ],
+ "status_q": [
+  "hoeveel stukken",
+  "stand",
+  "hoe sta ik ervoor",
+  "status"
+ ],
+ "repeat": [
+  "herhaal",
+  "zeg dat nog eens",
+  "wat deed je",
+  "wat was je zet",
+  "jouw zet"
+ ],
+ "hint": [
+  "welke kunnen zetten",
+  "wat kan ik zetten",
+  "welke stukken kunnen zetten",
+  "een tip"
+ ],
+ "quit": [
+  "stop met spelen",
+  "stop het spel",
+  "ik wil stoppen",
+  "pauzeer het spel",
+  "spel stoppen"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "van voren af aan",
+  "nieuw spel"
+ ],
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_heading": "Regels",
+ "rules_page": [
+  "Jij speelt wit en begint; Emkay speelt zwart. De donkere velden zijn genummerd van 1 tot 32 - zeg een zet als van en naar: 22 naar 18.",
+  "Een schijf zet één veld schuin vooruit. Slaan is verplicht: spring over een stuk van de ander naar het lege veld erachter, en blijf slaan zolang het kan.",
+  "Deense regels: schijven slaan ook achteruit, en een dam gaat zo ver als hij wil over de diagonaal en slaat op afstand.",
+  "Engelse regels: schijven slaan alleen vooruit, en een dam zet en slaat één veld tegelijk, in alle richtingen.",
+  "Een schijf die de achterste rij haalt, wordt dam. Wie niet kan zetten, verliest. Dertig zetten zonder slaan of schijfzet is remise.",
+  "Op een echt bord: zet de stukken van Emkay zoals hij zegt."
+ ],
+ "say": {
+  "intro": "Welkom bij Dammen!",
+  "welcome_back": "Welkom terug bij Dammen.",
+  "bye": "Het spel is bewaard. Zeg speel dammen om verder te gaan.",
+  "list": "{items} en {last}",
+  "none": "geen",
+  "rules_continental": "Jij speelt wit en begint; ik speel zwart. De donkere velden zijn genummerd van 1 tot 32, dus zeg een zet als van en naar: 22 naar 18. We spelen Deense regels: schijven slaan ook achteruit, en dammen gaan ver. Speel je op een echt bord? Zet dan mijn stukken zoals ik zeg.",
+  "rules_english": "Jij speelt wit en begint; ik speel zwart. De donkere velden zijn genummerd van 1 tot 32, dus zeg een zet als van en naar: 22 naar 18. We spelen Engelse regels: schijven slaan alleen vooruit, en dammen gaan één veld. Speel je op een echt bord? Zet dan mijn stukken zoals ik zeg.",
+  "your_turn": "Jouw zet.",
+  "your_turn_capture": "Jouw zet - en je moet slaan.",
+  "you_move": "Jij zet {via}.",
+  "i_move": "Ik zet {via}.",
+  "you_take": "Jij slaat op {squares}.",
+  "i_take": "Ik sla op {squares}.",
+  "you_crowned": "Jouw schijf wordt dam!",
+  "i_crowned": "Mijn schijf wordt dam.",
+  "status": "Jij hebt {you} stukken, ik heb er {me}.",
+  "you_cannot_move": "Je kunt niet zetten - ik win. Goed gespeeld! Zeg nieuw spel voor nog een.",
+  "i_cannot_move": "Ik kan niet zetten - jij wint! Goed gespeeld!",
+  "draw": "Dertig zetten zonder slaan - het is remise.",
+  "say_move": "Zeg een zet als van en naar, bijvoorbeeld 22 naar 18.",
+  "not_yours": "Op {sq} staat geen stuk van jou.",
+  "illegal": "{frm} naar {to} is geen zet.",
+  "must_capture": "Je moet slaan - met het stuk op {squares}.",
+  "which_way": "Van {frm} naar {to} kan op meer manieren: {ways}. Zeg ook de velden ertussen.",
+  "where_to": "Het stuk op {frm} kan naar {squares}. Waarheen?",
+  "cannot_go": "Het stuk op {frm} kan niet zetten.",
+  "can_move": "Je kunt de stukken op {squares} zetten.",
+  "help": "Zeg een zet als van en naar, bijvoorbeeld 22 naar 18; bij een lange slag zeg je ook de velden ertussen. Vraag welke stukken kunnen zetten, hoeveel stukken we hebben, of wat mijn zet was."
+ },
+ "panel": {
+  "you": "Jij",
+  "emkay": "Emkay",
+  "your_turn": "Jouw zet",
+  "must_capture": "Je moet slaan!",
+  "won": "Jij wint!",
+  "lost": "Emkay wint",
+  "draw": "Remise"
+ },
+ "store": {
+  "name": "Dammen",
+  "description": "Dammen tegen Emkay met je stem. De donkere velden zijn genummerd van 1 tot 32, dus een zet is gewoon \"22 naar 18\". Deense of Engelse regels. Speel op het scherm of op je eigen bord - zet de stukken van Emkay zoals hij zegt. Zeg \"speel dammen\".",
+  "examples": [
+   "speel dammen",
+   "22 naar 18",
+   "van 23 naar 14 naar 7",
+   "welke stukken kunnen zetten",
+   "wat was je zet",
+   "hoeveel stukken",
+   "speel dammen met Engelse regels",
+   "laat de regels zien"
+  ]
+ },
+ "cp": {
+  "title": "Dammen",
+  "game": "Het spel",
+  "none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+  "playing": "Het spel is nu bezig.",
+  "play": "Speel op het apparaat",
+  "started": "Het begint op het apparaat.",
+  "reset": "Opnieuw beginnen",
+  "was_reset": "Het bewaarde spel is weg.",
+  "confirm_reset": "Het bewaarde spel weggooien?",
+  "stop": "Stop het spel",
+  "settings": "Instellingen",
+  "pictures": "Afbeeldingen tonen",
+  "layout": "Schermstand",
+  "layout_auto": "Zoals het scherm staat",
+  "layout_portrait": "Staand",
+  "layout_landscape": "Liggend",
+  "pieces": "Stukken (jij – Emkay)",
+  "rules_kind": "Regels"
+ },
+ "cp_rules": {
+  "label": "Regels",
+  "continental": "Deense (continentale) regels",
+  "english": "Engelse regels"
+ }
+}

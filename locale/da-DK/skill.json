@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-checkers.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-checkers",
+  "package_name": "ovos-skill-checkers",
+  "pip_spec": "ovos-skill-checkers",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Dam",
+  "description": "Dam mod Emkay med stemmen. De mørke felter har numrene 1 til 32, så et træk er bare \"22 til 18\". Danske regler eller engelske regler. Spil på skærmen eller på dit eget bræt - flyt Emkays brikker, som den siger. Sig \"spil dam\".",
+  "examples": [
+    "spil dam",
+    "22 til 18",
+    "fra 23 til 14 til 7",
+    "hvilke brikker kan flytte",
+    "hvad var dit træk",
+    "hvor mange brikker",
+    "spil dam med engelske regler",
+    "vis reglerne"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/icon.png"
+}

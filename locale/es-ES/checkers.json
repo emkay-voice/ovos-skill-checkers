@@ -1,0 +1,163 @@
+{
+ "lang": "es",
+ "title": "Damas",
+ "names": [
+  "damas",
+  "las damas",
+  "juego de damas",
+  "una partida de damas"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para niños"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "variants": {
+  "english": [
+   "inglés",
+   "reglas inglesas",
+   "americano"
+  ],
+  "continental": [
+   "danés",
+   "reglas danesas",
+   "continental",
+   "internacional"
+  ]
+ },
+ "help": [
+  "ayuda",
+  "cómo se juega",
+  "qué tengo que hacer"
+ ],
+ "status_q": [
+  "cuántas fichas",
+  "marcador",
+  "cómo voy",
+  "estado"
+ ],
+ "repeat": [
+  "repite",
+  "dilo otra vez",
+  "qué has hecho",
+  "cuál fue tu jugada",
+  "tu jugada"
+ ],
+ "hint": [
+  "cuáles pueden mover",
+  "qué puedo mover",
+  "qué fichas pueden mover",
+  "una pista"
+ ],
+ "quit": [
+  "deja de jugar",
+  "sal del juego",
+  "quiero parar",
+  "pausa el juego",
+  "para el juego"
+ ],
+ "restart": [
+  "empieza de nuevo",
+  "desde el principio",
+  "juego nuevo"
+ ],
+ "rules_q": [
+  "enseña las reglas",
+  "cuáles son las reglas",
+  "las reglas",
+  "reglas"
+ ],
+ "rules_heading": "Reglas",
+ "rules_page": [
+  "Tú juegas con blancas y empiezas; Emkay juega con negras. Las casillas oscuras están numeradas del 1 al 32 - di una jugada como de y a: 22 a 18.",
+  "Una ficha avanza una casilla en diagonal. Comer es obligatorio: salta sobre una pieza del otro a la casilla vacía de detrás, y sigue comiendo mientras puedas.",
+  "Reglas danesas: las fichas también comen hacia atrás, y una dama va tan lejos como quiera por la diagonal y come a distancia.",
+  "Reglas inglesas: las fichas solo comen hacia delante, y una dama mueve y come de una casilla en una, en todas las direcciones.",
+  "Una ficha que llega a la última fila se corona dama. Quien no puede mover, pierde. Treinta jugadas sin comer ni mover fichas es tablas.",
+  "En un tablero de verdad: mueve las piezas de Emkay como diga."
+ ],
+ "say": {
+  "intro": "¡Bienvenido a las damas!",
+  "welcome_back": "Bienvenido de nuevo a las damas.",
+  "bye": "La partida está guardada. Di juega a las damas para seguir.",
+  "list": "{items} y {last}",
+  "none": "ninguna",
+  "rules_continental": "Tú juegas con blancas y empiezas; yo con negras. Las casillas oscuras están numeradas del 1 al 32, así que di una jugada como de y a: 22 a 18. Jugamos con reglas danesas: las fichas también comen hacia atrás, y las damas van lejos. ¿Juegas en un tablero de verdad? Entonces mueve mis piezas como yo diga.",
+  "rules_english": "Tú juegas con blancas y empiezas; yo con negras. Las casillas oscuras están numeradas del 1 al 32, así que di una jugada como de y a: 22 a 18. Jugamos con reglas inglesas: las fichas solo comen hacia delante, y las damas mueven una casilla. ¿Juegas en un tablero de verdad? Entonces mueve mis piezas como yo diga.",
+  "your_turn": "Tu jugada.",
+  "your_turn_capture": "Tu jugada - y tienes que comer.",
+  "you_move": "Mueves {via}.",
+  "i_move": "Muevo {via}.",
+  "you_take": "Comes en {squares}.",
+  "i_take": "Como en {squares}.",
+  "you_crowned": "¡Tu ficha se corona dama!",
+  "i_crowned": "Mi ficha se corona dama.",
+  "status": "Tú tienes {you} piezas, yo tengo {me}.",
+  "you_cannot_move": "No puedes mover - gano yo. ¡Buena partida! Di juego nuevo para otra.",
+  "i_cannot_move": "No puedo mover - ¡ganas tú! ¡Bien jugado!",
+  "draw": "Treinta jugadas sin comer - son tablas.",
+  "say_move": "Di una jugada como de y a, por ejemplo 22 a 18.",
+  "not_yours": "No tienes ninguna pieza en {sq}.",
+  "illegal": "{frm} a {to} no es una jugada.",
+  "must_capture": "Tienes que comer - con la pieza de {squares}.",
+  "which_way": "De {frm} a {to} hay más de un camino: {ways}. Di también las casillas de en medio.",
+  "where_to": "La pieza de {frm} puede ir a {squares}. ¿A cuál?",
+  "cannot_go": "La pieza de {frm} no puede mover.",
+  "can_move": "Puedes mover las piezas de {squares}.",
+  "help": "Di una jugada como de y a, por ejemplo 22 a 18; en una comida larga di también las casillas de en medio. Pregunta qué piezas pueden mover, cuántas piezas tenemos, o cuál fue mi jugada."
+ },
+ "panel": {
+  "you": "Tú",
+  "emkay": "Emkay",
+  "your_turn": "Tu jugada",
+  "must_capture": "¡Tienes que comer!",
+  "won": "¡Has ganado!",
+  "lost": "Emkay ha ganado",
+  "draw": "Tablas"
+ },
+ "store": {
+  "name": "Damas",
+  "description": "Damas contra Emkay con la voz. Las casillas oscuras están numeradas del 1 al 32, así que una jugada es solo \"22 a 18\". Reglas danesas o inglesas. Juega en la pantalla o en tu propio tablero - mueve las piezas de Emkay como diga. Di \"juega a las damas\".",
+  "examples": [
+   "juega a las damas",
+   "22 a 18",
+   "de 23 a 14 a 7",
+   "qué fichas pueden mover",
+   "cuál fue tu jugada",
+   "cuántas fichas",
+   "juega a las damas con reglas inglesas",
+   "enseña las reglas"
+  ]
+ },
+ "cp": {
+  "title": "Damas",
+  "game": "La partida",
+  "none": "No hay partida guardada – di juega para empezar una.",
+  "playing": "La partida está en curso.",
+  "play": "Jugar en el dispositivo",
+  "started": "Empieza en el dispositivo.",
+  "reset": "Empezar de nuevo",
+  "was_reset": "La partida guardada se ha borrado.",
+  "confirm_reset": "¿Borrar la partida guardada?",
+  "stop": "Parar la partida",
+  "settings": "Ajustes",
+  "pictures": "Mostrar imágenes",
+  "layout": "Orientación de la pantalla",
+  "layout_auto": "Según la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "pieces": "Piezas (tú – Emkay)",
+  "rules_kind": "Reglas"
+ },
+ "cp_rules": {
+  "label": "Reglas",
+  "continental": "Reglas danesas (continentales)",
+  "english": "Reglas inglesas"
+ }
+}

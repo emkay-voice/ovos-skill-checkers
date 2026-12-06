@@ -1,0 +1,163 @@
+{
+ "lang": "ca",
+ "title": "Dames",
+ "names": [
+  "dames",
+  "joc de dames",
+  "les dames",
+  "una partida de dames"
+ ],
+ "levels": {
+  "easy": [
+   "fàcil",
+   "facil",
+   "per a nens"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "variants": {
+  "english": [
+   "anglès",
+   "regles angleses",
+   "americà"
+  ],
+  "continental": [
+   "danès",
+   "regles daneses",
+   "continental",
+   "internacional"
+  ]
+ },
+ "help": [
+  "ajuda",
+  "com es juga",
+  "què he de fer"
+ ],
+ "status_q": [
+  "quantes fitxes",
+  "marcador",
+  "com vaig",
+  "estat"
+ ],
+ "repeat": [
+  "repeteix",
+  "torna-ho a dir",
+  "què has fet",
+  "quina ha estat la teva jugada",
+  "la teva jugada"
+ ],
+ "hint": [
+  "quines es poden moure",
+  "què puc moure",
+  "quines fitxes es poden moure",
+  "una pista"
+ ],
+ "quit": [
+  "deixa de jugar",
+  "surt del joc",
+  "vull parar",
+  "posa el joc en pausa",
+  "para el joc"
+ ],
+ "restart": [
+  "torna a començar",
+  "des del principi",
+  "joc nou"
+ ],
+ "rules_q": [
+  "mostra les regles",
+  "quines són les regles",
+  "les regles",
+  "regles"
+ ],
+ "rules_heading": "Regles",
+ "rules_page": [
+  "Tu jugues amb blanques i comences; l'Emkay juga amb negres. Les caselles fosques estan numerades de l'1 al 32 - digues una jugada com de i a: 22 a 18.",
+  "Una fitxa avança una casella en diagonal. Menjar és obligatori: salta per sobre d'una peça de l'altre fins a la casella buida del darrere, i continua mentre puguis.",
+  "Regles daneses: les fitxes també mengen enrere, i una dama va tan lluny com vulgui per la diagonal i menja a distància.",
+  "Regles angleses: les fitxes només mengen endavant, i una dama mou i menja d'una casella en una, en totes les direccions.",
+  "Una fitxa que arriba a l'última fila es corona dama. Qui no pot moure, perd. Trenta jugades sense menjar ni moure fitxes és taules.",
+  "En un tauler de veritat: mou les peces de l'Emkay com digui."
+ ],
+ "say": {
+  "intro": "Benvingut a les dames!",
+  "welcome_back": "Benvingut de nou a les dames.",
+  "bye": "La partida està desada. Digues juga a dames per continuar.",
+  "list": "{items} i {last}",
+  "none": "cap",
+  "rules_continental": "Tu jugues amb blanques i comences; jo amb negres. Les caselles fosques estan numerades de l'1 al 32, així que digues una jugada com de i a: 22 a 18. Juguem amb regles daneses: les fitxes també mengen enrere, i les dames van lluny. Jugues en un tauler de veritat? Doncs mou les meves peces com jo digui.",
+  "rules_english": "Tu jugues amb blanques i comences; jo amb negres. Les caselles fosques estan numerades de l'1 al 32, així que digues una jugada com de i a: 22 a 18. Juguem amb regles angleses: les fitxes només mengen endavant, i les dames mouen una casella. Jugues en un tauler de veritat? Doncs mou les meves peces com jo digui.",
+  "your_turn": "La teva jugada.",
+  "your_turn_capture": "La teva jugada - i has de menjar.",
+  "you_move": "Mous {via}.",
+  "i_move": "Moc {via}.",
+  "you_take": "Menges a {squares}.",
+  "i_take": "Menjo a {squares}.",
+  "you_crowned": "La teva fitxa es corona dama!",
+  "i_crowned": "La meva fitxa es corona dama.",
+  "status": "Tu tens {you} peces, jo en tinc {me}.",
+  "you_cannot_move": "No pots moure - guanyo jo. Bona partida! Digues joc nou per una altra.",
+  "i_cannot_move": "No puc moure - guanyes tu! Ben jugat!",
+  "draw": "Trenta jugades sense menjar - són taules.",
+  "say_move": "Digues una jugada com de i a, per exemple 22 a 18.",
+  "not_yours": "No tens cap peça a {sq}.",
+  "illegal": "{frm} a {to} no és una jugada.",
+  "must_capture": "Has de menjar - amb la peça de {squares}.",
+  "which_way": "De {frm} a {to} hi ha més d'un camí: {ways}. Digues també les caselles del mig.",
+  "where_to": "La peça de {frm} pot anar a {squares}. On?",
+  "cannot_go": "La peça de {frm} no es pot moure.",
+  "can_move": "Pots moure les peces de {squares}.",
+  "help": "Digues una jugada com de i a, per exemple 22 a 18; en una menjada llarga digues també les caselles del mig. Pregunta quines peces es poden moure, quantes peces tenim, o quina ha estat la meva jugada."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "La teva jugada",
+  "must_capture": "Has de menjar!",
+  "won": "Has guanyat!",
+  "lost": "L'Emkay ha guanyat",
+  "draw": "Taules"
+ },
+ "store": {
+  "name": "Dames",
+  "description": "Dames contra l'Emkay amb la veu. Les caselles fosques estan numerades de l'1 al 32, així que una jugada és només \"22 a 18\". Regles daneses o angleses. Juga a la pantalla o al teu tauler - mou les peces de l'Emkay com digui. Digues \"juga a dames\".",
+  "examples": [
+   "juga a dames",
+   "22 a 18",
+   "de 23 a 14 a 7",
+   "quines fitxes es poden moure",
+   "quina ha estat la teva jugada",
+   "quantes fitxes",
+   "juga a dames amb regles angleses",
+   "mostra les regles"
+  ]
+ },
+ "cp": {
+  "title": "Dames",
+  "game": "La partida",
+  "none": "No hi ha cap partida desada – digues juga per començar-ne una.",
+  "playing": "La partida està en curs.",
+  "play": "Juga al dispositiu",
+  "started": "Comença al dispositiu.",
+  "reset": "Torna a començar",
+  "was_reset": "La partida desada s'ha esborrat.",
+  "confirm_reset": "Esborrar la partida desada?",
+  "stop": "Para la partida",
+  "settings": "Configuració",
+  "pictures": "Mostra imatges",
+  "layout": "Orientació de la pantalla",
+  "layout_auto": "Segons la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horitzontal",
+  "pieces": "Peces (tu – Emkay)",
+  "rules_kind": "Regles"
+ },
+ "cp_rules": {
+  "label": "Regles",
+  "continental": "Regles daneses (continentals)",
+  "english": "Regles angleses"
+ }
+}

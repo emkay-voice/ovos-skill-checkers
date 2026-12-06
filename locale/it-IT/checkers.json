@@ -1,0 +1,160 @@
+{
+ "lang": "it",
+ "title": "Dama",
+ "names": [
+  "dama",
+  "il gioco della dama",
+  "una partita a dama"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "per bambini"
+  ],
+  "hard": [
+   "difficile"
+  ]
+ },
+ "variants": {
+  "english": [
+   "inglese",
+   "regole inglesi",
+   "americana"
+  ],
+  "continental": [
+   "danese",
+   "regole danesi",
+   "continentale",
+   "internazionale"
+  ]
+ },
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa devo fare"
+ ],
+ "status_q": [
+  "quante pedine",
+  "punteggio",
+  "come sto andando",
+  "stato"
+ ],
+ "repeat": [
+  "ripeti",
+  "dillo ancora",
+  "cosa hai fatto",
+  "qual era la tua mossa",
+  "la tua mossa"
+ ],
+ "hint": [
+  "quali possono muovere",
+  "cosa posso muovere",
+  "quali pedine possono muovere",
+  "un suggerimento"
+ ],
+ "quit": [
+  "smetti di giocare",
+  "esci dal gioco",
+  "voglio smettere",
+  "metti in pausa il gioco",
+  "ferma il gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "dall'inizio",
+  "nuova partita"
+ ],
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_heading": "Regole",
+ "rules_page": [
+  "Tu giochi il bianco e cominci; Emkay gioca il nero. Le case scure sono numerate da 1 a 32 - di' una mossa come da e a: 22 a 18.",
+  "Una pedina muove di una casa in diagonale in avanti. Prendere è obbligatorio: salta sopra un pezzo dell'altro sulla casa vuota dietro, e continua finché puoi.",
+  "Regole danesi: le pedine prendono anche all'indietro, e una dama va lontano quanto vuole sulla diagonale e prende a distanza.",
+  "Regole inglesi: le pedine prendono solo in avanti, e una dama muove e prende di una casa alla volta, in tutte le direzioni.",
+  "Una pedina che arriva all'ultima riga diventa dama. Chi non può muovere perde. Trenta mosse senza prese né mosse di pedina sono patta.",
+  "Su una damiera vera: muovi i pezzi di Emkay come dice."
+ ],
+ "say": {
+  "intro": "Benvenuto a Dama!",
+  "welcome_back": "Bentornato a Dama.",
+  "bye": "La partita è salvata. Di' gioca a dama per continuare.",
+  "list": "{items} e {last}",
+  "none": "nessuna",
+  "rules_continental": "Tu giochi il bianco e cominci; io il nero. Le case scure sono numerate da 1 a 32, quindi di' una mossa come da e a: 22 a 18. Giochiamo con le regole danesi: le pedine prendono anche all'indietro, e le dame vanno lontano. Giochi su una damiera vera? Allora muovi i miei pezzi come dico io.",
+  "rules_english": "Tu giochi il bianco e cominci; io il nero. Le case scure sono numerate da 1 a 32, quindi di' una mossa come da e a: 22 a 18. Giochiamo con le regole inglesi: le pedine prendono solo in avanti, e le dame muovono di una casa. Giochi su una damiera vera? Allora muovi i miei pezzi come dico io.",
+  "your_turn": "Tocca a te.",
+  "your_turn_capture": "Tocca a te - e devi prendere.",
+  "you_move": "Muovi {via}.",
+  "i_move": "Muovo {via}.",
+  "you_take": "Prendi in {squares}.",
+  "i_take": "Prendo in {squares}.",
+  "you_crowned": "La tua pedina diventa dama!",
+  "i_crowned": "La mia pedina diventa dama.",
+  "status": "Tu hai {you} pezzi, io ne ho {me}.",
+  "you_cannot_move": "Non puoi muovere - vinco io. Bella partita! Di' nuova partita per un'altra.",
+  "i_cannot_move": "Non posso muovere - vinci tu! Ben giocato!",
+  "draw": "Trenta mosse senza prese - è patta.",
+  "say_move": "Di' una mossa come da e a, per esempio 22 a 18.",
+  "not_yours": "In {sq} non c'è un tuo pezzo.",
+  "illegal": "{frm} a {to} non è una mossa.",
+  "must_capture": "Devi prendere - con il pezzo in {squares}.",
+  "which_way": "Da {frm} a {to} ci sono più strade: {ways}. Di' anche le case in mezzo.",
+  "where_to": "Il pezzo in {frm} può andare in {squares}. Dove?",
+  "cannot_go": "Il pezzo in {frm} non può muovere.",
+  "can_move": "Puoi muovere i pezzi in {squares}.",
+  "help": "Di' una mossa come da e a, per esempio 22 a 18; per una presa lunga di' anche le case in mezzo. Chiedi quali pezzi possono muovere, quanti pezzi abbiamo, o qual era la mia mossa."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "Tocca a te",
+  "must_capture": "Devi prendere!",
+  "won": "Hai vinto!",
+  "lost": "Emkay ha vinto",
+  "draw": "Patta"
+ },
+ "store": {
+  "name": "Dama",
+  "description": "Dama contro Emkay con la voce. Le case scure sono numerate da 1 a 32, quindi una mossa è solo \"22 a 18\". Regole danesi o inglesi. Gioca sullo schermo o sulla tua damiera - muovi i pezzi di Emkay come dice. Di' \"gioca a dama\".",
+  "examples": [
+   "gioca a dama",
+   "22 a 18",
+   "da 23 a 14 a 7",
+   "quali pedine possono muovere",
+   "qual era la tua mossa",
+   "quante pedine",
+   "gioca a dama con le regole inglesi",
+   "mostra le regole"
+  ]
+ },
+ "cp": {
+  "title": "Dama",
+  "game": "La partita",
+  "none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+  "playing": "La partita è in corso.",
+  "play": "Gioca sul dispositivo",
+  "started": "Parte sul dispositivo.",
+  "reset": "Ricomincia",
+  "was_reset": "La partita salvata è stata eliminata.",
+  "confirm_reset": "Eliminare la partita salvata?",
+  "stop": "Ferma la partita",
+  "settings": "Impostazioni",
+  "pictures": "Mostra immagini",
+  "layout": "Orientamento dello schermo",
+  "layout_auto": "Come sta lo schermo",
+  "layout_portrait": "Verticale",
+  "layout_landscape": "Orizzontale",
+  "pieces": "Pezzi (tu – Emkay)",
+  "rules_kind": "Regole"
+ },
+ "cp_rules": {
+  "label": "Regole",
+  "continental": "Regole danesi (continentali)",
+  "english": "Regole inglesi"
+ }
+}

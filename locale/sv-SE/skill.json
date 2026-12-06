@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-checkers.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-checkers",
+  "package_name": "ovos-skill-checkers",
+  "pip_spec": "ovos-skill-checkers",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Dam",
+  "description": "Dam mot Emkay med rösten. De mörka rutorna är numrerade 1 till 32, så ett drag är bara \"22 till 18\". Danska eller engelska regler. Spela på skärmen eller på ditt eget bräde - flytta Emkays pjäser som den säger. Säg \"spela dam\".",
+  "examples": [
+    "spela dam",
+    "22 till 18",
+    "från 23 till 14 till 7",
+    "vilka pjäser kan flytta",
+    "vad var ditt drag",
+    "hur många pjäser",
+    "spela dam med engelska regler",
+    "visa reglerna"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/icon.png"
+}

@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-checkers.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-checkers",
+  "package_name": "ovos-skill-checkers",
+  "pip_spec": "ovos-skill-checkers",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Dames",
+  "description": "Dames contra l'Emkay amb la veu. Les caselles fosques estan numerades de l'1 al 32, així que una jugada és només \"22 a 18\". Regles daneses o angleses. Juga a la pantalla o al teu tauler - mou les peces de l'Emkay com digui. Digues \"juga a dames\".",
+  "examples": [
+    "juga a dames",
+    "22 a 18",
+    "de 23 a 14 a 7",
+    "quines fitxes es poden moure",
+    "quina ha estat la teva jugada",
+    "quantes fitxes",
+    "juga a dames amb regles angleses",
+    "mostra les regles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/icon.png"
+}

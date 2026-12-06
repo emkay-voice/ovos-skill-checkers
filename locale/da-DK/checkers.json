@@ -1,0 +1,165 @@
+{
+ "lang": "da",
+ "title": "Dam",
+ "names": [
+  "dam",
+  "damspil",
+  "damspillet",
+  "et spil dam"
+ ],
+ "levels": {
+  "easy": [
+   "let",
+   "nem",
+   "en let",
+   "for børn"
+  ],
+  "hard": [
+   "svær",
+   "svært",
+   "en svær"
+  ]
+ },
+ "variants": {
+  "english": [
+   "engelsk",
+   "engelske regler",
+   "amerikansk"
+  ],
+  "continental": [
+   "dansk",
+   "danske regler",
+   "kontinental",
+   "international"
+  ]
+ },
+ "help": [
+  "hjælp",
+  "hvordan spiller man",
+  "hvad skal jeg gøre"
+ ],
+ "status_q": [
+  "hvor mange brikker",
+  "stillingen",
+  "hvordan går det",
+  "status"
+ ],
+ "repeat": [
+  "gentag",
+  "sig det igen",
+  "hvad gjorde du",
+  "hvad var dit træk",
+  "dit træk"
+ ],
+ "hint": [
+  "hvilke kan flytte",
+  "hvad kan jeg flytte",
+  "hvilke brikker kan flytte",
+  "et tip"
+ ],
+ "quit": [
+  "stop spillet",
+  "slut spillet",
+  "jeg vil stoppe",
+  "pause spillet",
+  "hold pause"
+ ],
+ "restart": [
+  "start forfra",
+  "forfra",
+  "nyt spil"
+ ],
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du spiller hvid og begynder; Emkay spiller sort. De mørke felter har numrene 1 til 32 - sig et træk som fra og til: 22 til 18.",
+  "En brik flytter et felt skråt frem. Det er tvunget at slå: hop over en af den andens brikker til det tomme felt bagved, og bliv ved, så længe du kan.",
+  "Danske regler: brikker slår også baglæns, og en dam går langt ad diagonalen og slår på afstand.",
+  "Engelske regler: brikker slår kun fremad, og en dam går og slår ét felt ad gangen, i alle retninger.",
+  "En brik, der når den bageste række, bliver dam. Den, der ikke kan flytte, har tabt. Tredive træk uden slag eller brikker der flytter er uafgjort.",
+  "På et rigtigt bræt: flyt Emkays brikker, som den siger."
+ ],
+ "say": {
+  "intro": "Velkommen til Dam!",
+  "welcome_back": "Velkommen tilbage til Dam.",
+  "bye": "Spillet er gemt. Sig spil dam for at fortsætte.",
+  "list": "{items} og {last}",
+  "none": "ingen",
+  "rules_continental": "Du spiller hvid og begynder; jeg spiller sort. De mørke felter har numrene 1 til 32, så sig et træk som fra og til: 22 til 18. Vi spiller danske regler: brikker slår også baglæns, og damer går langt. Spiller du på et rigtigt bræt? Så flyt mine brikker, som jeg siger.",
+  "rules_english": "Du spiller hvid og begynder; jeg spiller sort. De mørke felter har numrene 1 til 32, så sig et træk som fra og til: 22 til 18. Vi spiller engelske regler: brikker slår kun fremad, og damer går ét felt. Spiller du på et rigtigt bræt? Så flyt mine brikker, som jeg siger.",
+  "your_turn": "Dit træk.",
+  "your_turn_capture": "Dit træk - og du skal slå.",
+  "you_move": "Du flytter {via}.",
+  "i_move": "Jeg flytter {via}.",
+  "you_take": "Du slår på {squares}.",
+  "i_take": "Jeg slår på {squares}.",
+  "you_crowned": "Din brik bliver dam!",
+  "i_crowned": "Min brik bliver dam.",
+  "status": "Du har {you} brikker, jeg har {me}.",
+  "you_cannot_move": "Du kan ikke flytte - jeg vinder. Godt spil! Sig nyt spil for et til.",
+  "i_cannot_move": "Jeg kan ikke flytte - du vinder! Godt spillet!",
+  "draw": "Tredive træk uden slag - det er uafgjort.",
+  "say_move": "Sig et træk som fra og til, fx 22 til 18.",
+  "not_yours": "Der står ingen brik af dine på {sq}.",
+  "illegal": "{frm} til {to} er ikke et træk.",
+  "must_capture": "Du skal slå - med brikken på {squares}.",
+  "which_way": "Fra {frm} til {to} kan gå flere veje: {ways}. Sig også felterne imellem.",
+  "where_to": "Brikken på {frm} kan gå til {squares}. Hvorhen?",
+  "cannot_go": "Brikken på {frm} kan ikke flytte.",
+  "can_move": "Du kan flytte brikkerne på {squares}.",
+  "help": "Sig et træk som fra og til, fx 22 til 18; ved et langt slag siger du også felterne imellem. Spørg hvilke brikker der kan flytte, hvor mange brikker vi har, eller hvad mit træk var."
+ },
+ "panel": {
+  "you": "Dig",
+  "emkay": "Emkay",
+  "your_turn": "Dit træk",
+  "must_capture": "Du skal slå!",
+  "won": "Du vandt!",
+  "lost": "Emkay vandt",
+  "draw": "Uafgjort"
+ },
+ "store": {
+  "name": "Dam",
+  "description": "Dam mod Emkay med stemmen. De mørke felter har numrene 1 til 32, så et træk er bare \"22 til 18\". Danske regler eller engelske regler. Spil på skærmen eller på dit eget bræt - flyt Emkays brikker, som den siger. Sig \"spil dam\".",
+  "examples": [
+   "spil dam",
+   "22 til 18",
+   "fra 23 til 14 til 7",
+   "hvilke brikker kan flytte",
+   "hvad var dit træk",
+   "hvor mange brikker",
+   "spil dam med engelske regler",
+   "vis reglerne"
+  ]
+ },
+ "cp": {
+  "title": "Dam",
+  "game": "Spillet",
+  "none": "Intet gemt spil – sig spil for at starte et.",
+  "playing": "Spillet er i gang nu.",
+  "play": "Spil på enheden",
+  "started": "Det starter på enheden.",
+  "reset": "Start forfra",
+  "was_reset": "Det gemte spil er væk.",
+  "confirm_reset": "Smid det gemte spil væk?",
+  "stop": "Stop spillet",
+  "settings": "Indstillinger",
+  "pictures": "Vis billeder",
+  "layout": "Skærmens retning",
+  "layout_auto": "Som skærmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "pieces": "Brikker (dig – Emkay)",
+  "rules_kind": "Regler"
+ },
+ "cp_rules": {
+  "label": "Regler",
+  "continental": "Danske (kontinentale) regler",
+  "english": "Engelske regler"
+ }
+}

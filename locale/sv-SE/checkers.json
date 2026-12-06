@@ -1,0 +1,163 @@
+{
+ "lang": "sv",
+ "title": "Dam",
+ "names": [
+  "dam",
+  "damspel",
+  "damspelet",
+  "ett parti dam"
+ ],
+ "levels": {
+  "easy": [
+   "lätt",
+   "enkel",
+   "för barn"
+  ],
+  "hard": [
+   "svår",
+   "svårt"
+  ]
+ },
+ "variants": {
+  "english": [
+   "engelsk",
+   "engelska regler",
+   "amerikansk"
+  ],
+  "continental": [
+   "dansk",
+   "danska regler",
+   "kontinental",
+   "internationell"
+  ]
+ },
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad ska jag göra"
+ ],
+ "status_q": [
+  "hur många pjäser",
+  "ställningen",
+  "hur går det",
+  "status"
+ ],
+ "repeat": [
+  "upprepa",
+  "säg det igen",
+  "vad gjorde du",
+  "vad var ditt drag",
+  "ditt drag"
+ ],
+ "hint": [
+  "vilka kan flytta",
+  "vad kan jag flytta",
+  "vilka pjäser kan flytta",
+  "ett tips"
+ ],
+ "quit": [
+  "sluta spela",
+  "avsluta spelet",
+  "jag vill sluta",
+  "pausa spelet",
+  "stoppa spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du spelar vit och börjar; Emkay spelar svart. De mörka rutorna är numrerade 1 till 32 - säg ett drag som från och till: 22 till 18.",
+  "En pjäs flyttar en ruta snett framåt. Det är tvång att slå: hoppa över en av den andres pjäser till den tomma rutan bakom, och fortsätt så länge du kan.",
+  "Danska regler: pjäser slår också bakåt, och en dam går så långt den vill längs diagonalen och slår på avstånd.",
+  "Engelska regler: pjäser slår bara framåt, och en dam flyttar och slår en ruta i taget, åt alla håll.",
+  "En pjäs som når bortre raden blir dam. Den som inte kan flytta förlorar. Trettio drag utan slag eller pjäsdrag är remi.",
+  "På ett riktigt bräde: flytta Emkays pjäser som den säger."
+ ],
+ "say": {
+  "intro": "Välkommen till Dam!",
+  "welcome_back": "Välkommen tillbaka till Dam.",
+  "bye": "Spelet är sparat. Säg spela dam för att fortsätta.",
+  "list": "{items} och {last}",
+  "none": "inga",
+  "rules_continental": "Du spelar vit och börjar; jag spelar svart. De mörka rutorna är numrerade 1 till 32, så säg ett drag som från och till: 22 till 18. Vi spelar danska regler: pjäser slår också bakåt, och damer går långt. Spelar du på ett riktigt bräde? Flytta då mina pjäser som jag säger.",
+  "rules_english": "Du spelar vit och börjar; jag spelar svart. De mörka rutorna är numrerade 1 till 32, så säg ett drag som från och till: 22 till 18. Vi spelar engelska regler: pjäser slår bara framåt, och damer går en ruta. Spelar du på ett riktigt bräde? Flytta då mina pjäser som jag säger.",
+  "your_turn": "Ditt drag.",
+  "your_turn_capture": "Ditt drag - och du måste slå.",
+  "you_move": "Du flyttar {via}.",
+  "i_move": "Jag flyttar {via}.",
+  "you_take": "Du slår på {squares}.",
+  "i_take": "Jag slår på {squares}.",
+  "you_crowned": "Din pjäs blir dam!",
+  "i_crowned": "Min pjäs blir dam.",
+  "status": "Du har {you} pjäser, jag har {me}.",
+  "you_cannot_move": "Du kan inte flytta - jag vinner. Bra spelat! Säg nytt spel för ett till.",
+  "i_cannot_move": "Jag kan inte flytta - du vinner! Bra spelat!",
+  "draw": "Trettio drag utan slag - det är remi.",
+  "say_move": "Säg ett drag som från och till, till exempel 22 till 18.",
+  "not_yours": "Det står ingen pjäs av dina på {sq}.",
+  "illegal": "{frm} till {to} är inget drag.",
+  "must_capture": "Du måste slå - med pjäsen på {squares}.",
+  "which_way": "Från {frm} till {to} går det flera vägar: {ways}. Säg också rutorna emellan.",
+  "where_to": "Pjäsen på {frm} kan gå till {squares}. Vart?",
+  "cannot_go": "Pjäsen på {frm} kan inte flytta.",
+  "can_move": "Du kan flytta pjäserna på {squares}.",
+  "help": "Säg ett drag som från och till, till exempel 22 till 18; vid ett långt slag säger du också rutorna emellan. Fråga vilka pjäser som kan flytta, hur många pjäser vi har, eller vad mitt drag var."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Ditt drag",
+  "must_capture": "Du måste slå!",
+  "won": "Du vann!",
+  "lost": "Emkay vann",
+  "draw": "Remi"
+ },
+ "store": {
+  "name": "Dam",
+  "description": "Dam mot Emkay med rösten. De mörka rutorna är numrerade 1 till 32, så ett drag är bara \"22 till 18\". Danska eller engelska regler. Spela på skärmen eller på ditt eget bräde - flytta Emkays pjäser som den säger. Säg \"spela dam\".",
+  "examples": [
+   "spela dam",
+   "22 till 18",
+   "från 23 till 14 till 7",
+   "vilka pjäser kan flytta",
+   "vad var ditt drag",
+   "hur många pjäser",
+   "spela dam med engelska regler",
+   "visa reglerna"
+  ]
+ },
+ "cp": {
+  "title": "Dam",
+  "game": "Spelet",
+  "none": "Inget sparat spel – säg spela för att starta ett.",
+  "playing": "Spelet pågår nu.",
+  "play": "Spela på enheten",
+  "started": "Det startar på enheten.",
+  "reset": "Börja om",
+  "was_reset": "Det sparade spelet är borta.",
+  "confirm_reset": "Släng det sparade spelet?",
+  "stop": "Stoppa spelet",
+  "settings": "Inställningar",
+  "pictures": "Visa bilder",
+  "layout": "Skärmens riktning",
+  "layout_auto": "Som skärmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggande",
+  "pieces": "Pjäser (du – Emkay)",
+  "rules_kind": "Regler"
+ },
+ "cp_rules": {
+  "label": "Regler",
+  "continental": "Danska (kontinentala) regler",
+  "english": "Engelska regler"
+ }
+}

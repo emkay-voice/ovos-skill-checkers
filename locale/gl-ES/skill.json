@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-checkers.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-checkers",
+  "package_name": "ovos-skill-checkers",
+  "pip_spec": "ovos-skill-checkers",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Damas",
+  "description": "Damas contra Emkay coa voz. As casas escuras están numeradas do 1 ao 32, así que unha xogada é só \"22 a 18\". Regras danesas ou inglesas. Xoga na pantalla ou no teu taboleiro - move as pezas de Emkay como diga. Di \"xoga ás damas\".",
+  "examples": [
+    "xoga ás damas",
+    "22 a 18",
+    "de 23 a 14 a 7",
+    "que fichas poden mover",
+    "cal foi a túa xogada",
+    "cantas fichas",
+    "xoga ás damas con regras inglesas",
+    "amosa as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/icon.png"
+}

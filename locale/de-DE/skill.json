@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-checkers.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-checkers",
+  "package_name": "ovos-skill-checkers",
+  "pip_spec": "ovos-skill-checkers",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Dame",
+  "description": "Dame gegen Emkay per Stimme. Die dunklen Felder sind von 1 bis 32 nummeriert, also ist ein Zug einfach \"22 nach 18\". Dänische oder englische Regeln. Spiel auf dem Bildschirm oder auf deinem eigenen Brett - zieh Emkays Steine, wie es sagt. Sag \"spiele Dame\".",
+  "examples": [
+    "spiele Dame",
+    "22 nach 18",
+    "von 23 nach 14 nach 7",
+    "welche Steine können ziehen",
+    "was war dein Zug",
+    "wie viele Steine",
+    "spiele Dame mit englischen Regeln",
+    "zeig die Regeln"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/icon.png"
+}

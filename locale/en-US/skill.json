@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-checkers.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-checkers",
+  "package_name": "ovos-skill-checkers",
+  "pip_spec": "ovos-skill-checkers",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Checkers",
+  "description": "Checkers (draughts) against Emkay by voice. The dark squares are numbered 1 to 32, so a move is just \"22 to 18\". Continental rules as in Denmark, or English rules. Play on the screen, or on your own board - move Emkay's pieces as it says. Say \"play checkers\".",
+  "examples": [
+    "play checkers",
+    "22 to 18",
+    "from 23 to 14 to 7",
+    "which pieces can move",
+    "what was your move",
+    "how many pieces",
+    "play checkers with english rules",
+    "show the rules"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/icon.png"
+}

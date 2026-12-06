@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-checkers.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-checkers",
+  "package_name": "ovos-skill-checkers",
+  "pip_spec": "ovos-skill-checkers",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Damas",
+  "description": "Damas contra Emkay con la voz. Las casillas oscuras están numeradas del 1 al 32, así que una jugada es solo \"22 a 18\". Reglas danesas o inglesas. Juega en la pantalla o en tu propio tablero - mueve las piezas de Emkay como diga. Di \"juega a las damas\".",
+  "examples": [
+    "juega a las damas",
+    "22 a 18",
+    "de 23 a 14 a 7",
+    "qué fichas pueden mover",
+    "cuál fue tu jugada",
+    "cuántas fichas",
+    "juega a las damas con reglas inglesas",
+    "enseña las reglas"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/icon.png"
+}

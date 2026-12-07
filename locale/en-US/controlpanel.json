@@ -21,5 +21,7 @@
  "checkers.rules": "Rules • You play white and begin; Emkay plays black. The dark squares are numbered 1 to 32 - say a move as from and to: 22 to 18. • A man moves one square diagonally forward. Capturing is compulsory: jump over a piece of the other's onto the empty square behind it, and go on jumping as long as you can. • Continental rules (as in Denmark): men also capture backwards, and a king flies any distance along a diagonal and captures from afar. • English rules: men capture forward only, and a king moves and captures one square at a time, in any direction. • A man reaching the far row becomes a king. A player who cannot move loses. Thirty moves without a capture or a man moving is a draw. • On a real board: move Emkay's pieces as it says.",
  "checkers.rules_label": "Rules",
  "checkers.rules_continental": "Continental (as in Denmark)",
- "checkers.rules_english": "English draughts"
+ "checkers.rules_english": "English draughts",
+ "checkers.answer_seconds": "Time to think (seconds)",
+ "checkers.answer_seconds.hint": "How long it waits quietly for an answer – listening without the wake word – before a kind reminder."
 }

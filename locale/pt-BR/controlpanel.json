@@ -21,5 +21,7 @@
  "checkers.rules": "Regras • Você joga com as brancas e começa; a Emkay joga com as pretas. As casas escuras são numeradas de 1 a 32 - diga uma jogada como de e para: 22 para 18. • Uma pedra anda uma casa na diagonal para a frente. Capturar é obrigatório: pule sobre uma peça do outro para a casa vazia atrás, e continue enquanto puder. • Regras dinamarquesas: as pedras também capturam para trás, e uma dama anda o quanto quiser na diagonal e captura de longe. • Regras inglesas: as pedras só capturam para a frente, e uma dama anda e captura uma casa por vez, em todas as direções. • Uma pedra que chega à última fileira vira dama. Quem não pode mover perde. Trinta jogadas sem captura nem movimento de pedra é empate. • Num tabuleiro de verdade: mova as peças da Emkay como ela disser.",
  "checkers.rules_label": "Regras",
  "checkers.rules_continental": "Regras dinamarquesas (continentais)",
- "checkers.rules_english": "Regras inglesas"
+ "checkers.rules_english": "Regras inglesas",
+ "checkers.answer_seconds": "Tempo para pensar (segundos)",
+ "checkers.answer_seconds.hint": "Quanto tempo espera em silêncio por uma resposta – ouvindo sem palavra de ativação – antes de um lembrete gentil."
 }

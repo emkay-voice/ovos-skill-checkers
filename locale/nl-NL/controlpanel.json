@@ -21,5 +21,7 @@
  "checkers.rules": "Regels • Jij speelt wit en begint; Emkay speelt zwart. De donkere velden zijn genummerd van 1 tot 32 - zeg een zet als van en naar: 22 naar 18. • Een schijf zet één veld schuin vooruit. Slaan is verplicht: spring over een stuk van de ander naar het lege veld erachter, en blijf slaan zolang het kan. • Deense regels: schijven slaan ook achteruit, en een dam gaat zo ver als hij wil over de diagonaal en slaat op afstand. • Engelse regels: schijven slaan alleen vooruit, en een dam zet en slaat één veld tegelijk, in alle richtingen. • Een schijf die de achterste rij haalt, wordt dam. Wie niet kan zetten, verliest. Dertig zetten zonder slaan of schijfzet is remise. • Op een echt bord: zet de stukken van Emkay zoals hij zegt.",
  "checkers.rules_label": "Regels",
  "checkers.rules_continental": "Deense (continentale) regels",
- "checkers.rules_english": "Engelse regels"
+ "checkers.rules_english": "Engelse regels",
+ "checkers.answer_seconds": "Bedenktijd (seconden)",
+ "checkers.answer_seconds.hint": "Hoe lang er stil op een antwoord wordt gewacht – luisterend zonder activeringswoord – voor een vriendelijke herinnering."
 }

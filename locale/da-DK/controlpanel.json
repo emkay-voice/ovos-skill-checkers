@@ -21,5 +21,7 @@
  "checkers.rules": "Regler • Du spiller hvid og begynder; Emkay spiller sort. De mørke felter har numrene 1 til 32 - sig et træk som fra og til: 22 til 18. • En brik flytter et felt skråt frem. Det er tvunget at slå: hop over en af den andens brikker til det tomme felt bagved, og bliv ved, så længe du kan. • Danske regler: brikker slår også baglæns, og en dam går langt ad diagonalen og slår på afstand. • Engelske regler: brikker slår kun fremad, og en dam går og slår ét felt ad gangen, i alle retninger. • En brik, der når den bageste række, bliver dam. Den, der ikke kan flytte, har tabt. Tredive træk uden slag eller brikker der flytter er uafgjort. • På et rigtigt bræt: flyt Emkays brikker, som den siger.",
  "checkers.rules_label": "Regler",
  "checkers.rules_continental": "Danske (kontinentale) regler",
- "checkers.rules_english": "Engelske regler"
+ "checkers.rules_english": "Engelske regler",
+ "checkers.answer_seconds": "Betænkningstid (sekunder)",
+ "checkers.answer_seconds.hint": "Hvor længe der ventes stille på et svar – og lyttes uden vækkeord – før en venlig påmindelse."
 }

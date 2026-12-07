@@ -21,5 +21,7 @@
  "checkers.rules": "Regras • Ti xogas coas brancas e comezas; Emkay xoga coas negras. As casas escuras están numeradas do 1 ao 32 - di unha xogada como de e a: 22 a 18. • Unha ficha avanza unha casa en diagonal. Comer é obrigatorio: salta por riba dunha peza do outro á casa baleira de detrás, e segue mentres poidas. • Regras danesas: as fichas tamén comen cara atrás, e unha dama vai tan lonxe como queira pola diagonal e come a distancia. • Regras inglesas: as fichas só comen cara adiante, e unha dama move e come dunha casa en unha, en todas as direccións. • Unha ficha que chega á última fila corónase dama. Quen non pode mover, perde. Trinta xogadas sen comer nin mover fichas é táboas. • Nun taboleiro de verdade: move as pezas de Emkay como diga.",
  "checkers.rules_label": "Regras",
  "checkers.rules_continental": "Regras danesas (continentais)",
- "checkers.rules_english": "Regras inglesas"
+ "checkers.rules_english": "Regras inglesas",
+ "checkers.answer_seconds": "Tempo para pensar (segundos)",
+ "checkers.answer_seconds.hint": "Canto tempo agarda en silencio unha resposta – escoitando sen palabra de activación – antes dun recordatorio amable."
 }

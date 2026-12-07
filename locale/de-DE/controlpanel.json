@@ -21,5 +21,7 @@
  "checkers.rules": "Regeln • Du spielst Weiß und fängst an; Emkay spielt Schwarz. Die dunklen Felder sind von 1 bis 32 nummeriert - sag einen Zug als von und nach: 22 nach 18. • Ein Stein zieht ein Feld schräg vorwärts. Schlagen ist Pflicht: spring über einen Stein des anderen auf das freie Feld dahinter, und schlag weiter, solange es geht. • Dänische Regeln: Steine schlagen auch rückwärts, und eine Dame zieht beliebig weit auf der Diagonale und schlägt aus der Ferne. • Englische Regeln: Steine schlagen nur vorwärts, und eine Dame zieht und schlägt ein Feld weit, in alle Richtungen. • Ein Stein, der die hinterste Reihe erreicht, wird Dame. Wer nicht ziehen kann, verliert. Dreißig Züge ohne Schlagen oder Steinzug sind unentschieden. • Auf einem echten Brett: zieh Emkays Steine, wie es sagt.",
  "checkers.rules_label": "Regeln",
  "checkers.rules_continental": "Dänische (kontinentale) Regeln",
- "checkers.rules_english": "Englische Regeln"
+ "checkers.rules_english": "Englische Regeln",
+ "checkers.answer_seconds": "Bedenkzeit (Sekunden)",
+ "checkers.answer_seconds.hint": "Wie lange still auf eine Antwort gewartet wird – ohne Aktivierungswort zugehört – vor einer freundlichen Erinnerung."
 }

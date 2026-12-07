@@ -85,6 +85,10 @@ In the control panel (*Checkers*, under Everyday): the game on now or the saved 
 the device, start over, stop – and **Rules** (Danish or English), **Show pictures** and **Layout**
 (`auto`, `portrait`, `landscape`).
 
+**Time to think** (`answer_seconds`, 60 seconds): your move is heard without the wake word,
+however long you think – the listener's hybrid mode, through [ovos-patient-listening](https://github.com/emkay-voice/ovos-patient-listening). After a quiet while it says "take your time", then "are you
+still there?", and then the game waits, saved, for the wake word.
+
 ## For developers
 
 The rules and Emkay's play (`engine.py`) are plain Python with no OVOS in it:

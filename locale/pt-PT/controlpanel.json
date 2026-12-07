@@ -21,5 +21,7 @@
  "checkers.rules": "Regras • Tu jogas com as brancas e começas; a Emkay joga com as pretas. As casas escuras estão numeradas de 1 a 32 - diz uma jogada como de e para: 22 para 18. • Uma pedra avança uma casa na diagonal. Comer é obrigatório: salta sobre uma peça do outro para a casa vazia atrás, e continua enquanto puderes. • Regras dinamarquesas: as pedras também comem para trás, e uma dama anda o que quiser na diagonal e come à distância. • Regras inglesas: as pedras só comem para a frente, e uma dama anda e come uma casa de cada vez, em todas as direções. • Uma pedra que chega à última fila passa a dama. Quem não pode mexer perde. Trinta jogadas sem comer nem mexer pedras é empate. • Num tabuleiro a sério: mexe as peças da Emkay como ela disser.",
  "checkers.rules_label": "Regras",
  "checkers.rules_continental": "Regras dinamarquesas (continentais)",
- "checkers.rules_english": "Regras inglesas"
+ "checkers.rules_english": "Regras inglesas",
+ "checkers.answer_seconds": "Tempo para pensar (segundos)",
+ "checkers.answer_seconds.hint": "Quanto tempo espera em silêncio por uma resposta – a ouvir sem palavra de ativação – antes de um lembrete simpático."
 }

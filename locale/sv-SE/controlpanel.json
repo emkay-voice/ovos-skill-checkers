@@ -21,5 +21,7 @@
  "checkers.rules": "Regler • Du spelar vit och börjar; Emkay spelar svart. De mörka rutorna är numrerade 1 till 32 - säg ett drag som från och till: 22 till 18. • En pjäs flyttar en ruta snett framåt. Det är tvång att slå: hoppa över en av den andres pjäser till den tomma rutan bakom, och fortsätt så länge du kan. • Danska regler: pjäser slår också bakåt, och en dam går så långt den vill längs diagonalen och slår på avstånd. • Engelska regler: pjäser slår bara framåt, och en dam flyttar och slår en ruta i taget, åt alla håll. • En pjäs som når bortre raden blir dam. Den som inte kan flytta förlorar. Trettio drag utan slag eller pjäsdrag är remi. • På ett riktigt bräde: flytta Emkays pjäser som den säger.",
  "checkers.rules_label": "Regler",
  "checkers.rules_continental": "Danska (kontinentala) regler",
- "checkers.rules_english": "Engelska regler"
+ "checkers.rules_english": "Engelska regler",
+ "checkers.answer_seconds": "Betänketid (sekunder)",
+ "checkers.answer_seconds.hint": "Hur länge den väntar tyst på ett svar – och lyssnar utan väckningsord – innan en vänlig påminnelse."
 }

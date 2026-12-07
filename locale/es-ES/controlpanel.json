@@ -21,5 +21,7 @@
  "checkers.rules": "Reglas • Tú juegas con blancas y empiezas; Emkay juega con negras. Las casillas oscuras están numeradas del 1 al 32 - di una jugada como de y a: 22 a 18. • Una ficha avanza una casilla en diagonal. Comer es obligatorio: salta sobre una pieza del otro a la casilla vacía de detrás, y sigue comiendo mientras puedas. • Reglas danesas: las fichas también comen hacia atrás, y una dama va tan lejos como quiera por la diagonal y come a distancia. • Reglas inglesas: las fichas solo comen hacia delante, y una dama mueve y come de una casilla en una, en todas las direcciones. • Una ficha que llega a la última fila se corona dama. Quien no puede mover, pierde. Treinta jugadas sin comer ni mover fichas es tablas. • En un tablero de verdad: mueve las piezas de Emkay como diga.",
  "checkers.rules_label": "Reglas",
  "checkers.rules_continental": "Reglas danesas (continentales)",
- "checkers.rules_english": "Reglas inglesas"
+ "checkers.rules_english": "Reglas inglesas",
+ "checkers.answer_seconds": "Tiempo para pensar (segundos)",
+ "checkers.answer_seconds.hint": "Cuánto tiempo espera en silencio una respuesta – escuchando sin palabra de activación – antes de un recordatorio amable."
 }

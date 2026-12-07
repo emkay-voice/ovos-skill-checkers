@@ -21,5 +21,7 @@
  "checkers.rules": "Regole • Tu giochi il bianco e cominci; Emkay gioca il nero. Le case scure sono numerate da 1 a 32 - di' una mossa come da e a: 22 a 18. • Una pedina muove di una casa in diagonale in avanti. Prendere è obbligatorio: salta sopra un pezzo dell'altro sulla casa vuota dietro, e continua finché puoi. • Regole danesi: le pedine prendono anche all'indietro, e una dama va lontano quanto vuole sulla diagonale e prende a distanza. • Regole inglesi: le pedine prendono solo in avanti, e una dama muove e prende di una casa alla volta, in tutte le direzioni. • Una pedina che arriva all'ultima riga diventa dama. Chi non può muovere perde. Trenta mosse senza prese né mosse di pedina sono patta. • Su una damiera vera: muovi i pezzi di Emkay come dice.",
  "checkers.rules_label": "Regole",
  "checkers.rules_continental": "Regole danesi (continentali)",
- "checkers.rules_english": "Regole inglesi"
+ "checkers.rules_english": "Regole inglesi",
+ "checkers.answer_seconds": "Tempo per pensare (secondi)",
+ "checkers.answer_seconds.hint": "Quanto aspetta in silenzio una risposta – ascoltando senza parola di attivazione – prima di un gentile promemoria."
 }

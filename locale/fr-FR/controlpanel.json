@@ -21,5 +21,7 @@
  "checkers.rules": "Règles • Tu joues les blancs et tu commences ; Emkay joue les noirs. Les cases foncées sont numérotées de 1 à 32 - dis un coup comme de et à : 22 à 18. • Un pion avance d'une case en diagonale. La prise est obligatoire : saute par-dessus une pièce de l'autre vers la case vide derrière, et continue tant que tu peux. • Règles danoises : les pions prennent aussi en arrière, et une dame va aussi loin qu'elle veut sur la diagonale et prend à distance. • Règles anglaises : les pions ne prennent qu'en avant, et une dame avance et prend d'une case à la fois, dans toutes les directions. • Un pion qui atteint la dernière rangée devient dame. Celui qui ne peut plus jouer a perdu. Trente coups sans prise ni coup de pion font match nul. • Sur un vrai damier : déplace les pièces d'Emkay comme il le dit.",
  "checkers.rules_label": "Règles",
  "checkers.rules_continental": "Règles danoises (continentales)",
- "checkers.rules_english": "Règles anglaises"
+ "checkers.rules_english": "Règles anglaises",
+ "checkers.answer_seconds": "Temps de réflexion (secondes)",
+ "checkers.answer_seconds.hint": "Combien de temps il attend une réponse en silence – en écoutant sans mot d'activation – avant un gentil rappel."
 }

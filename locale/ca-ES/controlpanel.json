@@ -21,5 +21,7 @@
  "checkers.rules": "Regles • Tu jugues amb blanques i comences; l'Emkay juga amb negres. Les caselles fosques estan numerades de l'1 al 32 - digues una jugada com de i a: 22 a 18. • Una fitxa avança una casella en diagonal. Menjar és obligatori: salta per sobre d'una peça de l'altre fins a la casella buida del darrere, i continua mentre puguis. • Regles daneses: les fitxes també mengen enrere, i una dama va tan lluny com vulgui per la diagonal i menja a distància. • Regles angleses: les fitxes només mengen endavant, i una dama mou i menja d'una casella en una, en totes les direccions. • Una fitxa que arriba a l'última fila es corona dama. Qui no pot moure, perd. Trenta jugades sense menjar ni moure fitxes és taules. • En un tauler de veritat: mou les peces de l'Emkay com digui.",
  "checkers.rules_label": "Regles",
  "checkers.rules_continental": "Regles daneses (continentals)",
- "checkers.rules_english": "Regles angleses"
+ "checkers.rules_english": "Regles angleses",
+ "checkers.answer_seconds": "Temps per pensar (segons)",
+ "checkers.answer_seconds.hint": "Quant de temps espera en silenci una resposta – escoltant sense paraula d'activació – abans d'un recordatori amable."
 }

@@ -21,5 +21,7 @@
  "checkers.rules": "Arauak • Zuk zuriekin jokatzen duzu eta zu hasten zara; Emkayk beltzekin. Lauki ilunak 1etik 32ra zenbakituta daude - esan mugimendu bat nondik eta nora: 22tik 18ra. • Fitxa batek lauki bat aurrera egiten du diagonalean. Jatea derrigorrezkoa da: salto egin bestearen pieza baten gainetik atzeko lauki hutsera, eta jarraitu ahal duzun bitartean. • Arau daniarrak: fitxek atzerantz ere jaten dute, eta dama batek diagonalean nahi bezain urrun egiten du eta urrunetik jaten du. • Arau ingelesak: fitxek aurrerantz bakarrik jaten dute, eta dama batek lauki bat mugitzen du eta jaten du aldiko, norabide guztietan. • Azken errenkadara iristen den fitxa dama bihurtzen da. Mugitu ezin duenak galtzen du. Hogeita hamar mugimendu jan gabe edo fitxarik mugitu gabe berdinketa da. • Benetako taula batean: mugitu Emkayren piezak berak esan bezala.",
  "checkers.rules_label": "Arauak",
  "checkers.rules_continental": "Arau daniarrak (kontinentalak)",
- "checkers.rules_english": "Arau ingelesak"
+ "checkers.rules_english": "Arau ingelesak",
+ "checkers.answer_seconds": "Pentsatzeko denbora (segundoak)",
+ "checkers.answer_seconds.hint": "Zenbat denbora itxaroten duen isilik erantzun baten zain – esnatze-hitzik gabe entzuten – oroigarri atsegin baten aurretik."
 }

@@ -109,6 +109,16 @@
        "label": "checkers.rules_english"
       }
      ]
+    },
+    {
+     "name": "answer_seconds",
+     "label": "checkers.answer_seconds",
+     "hint": "checkers.answer_seconds.hint",
+     "type": "number",
+     "default": 60,
+     "min": 10,
+     "max": 300,
+     "step": 10
     }
    ]
   }

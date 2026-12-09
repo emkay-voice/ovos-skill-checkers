@@ -1,11 +1,11 @@
-# <img src='icon.png' card_color='#1E3A8A' width='50' height='50' style='vertical-align:bottom'/> Checkers
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/icon.png' card_color='#1E3A8A' width='50' height='50' style='vertical-align:bottom'/> Checkers
 
 **Checkers (draughts) against Emkay, by voice.** The dark squares are numbered 1 to 32, the way
 draughts players have always written their games, so a move is just *"22 to 18"*. Danish
 (continental) or English rules. Play on the screen – or on your own board, and move Emkay's pieces
 as it says. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-<img src='screenshot.png' alt='Checkers on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Checkers on a standing screen' height='300'/>
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/screenshot.png' alt='Checkers on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-checkers/main/screenshot-portrait.png' alt='Checkers on a standing screen' height='300'/>
 
 ## Examples
 

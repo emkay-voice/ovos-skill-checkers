@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-checkers"
-version = "0.1.0a4"
+version = ""
 description = "Checkers (draughts) against Emkay by voice, Danish or English rules. With pictures. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
